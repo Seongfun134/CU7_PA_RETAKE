@@ -1,0 +1,1 @@
+{"columns": ["age_years", "area", "size_sqft", "furnishing", "bedrooms", "property_type", "distance_lrt_km", "floor_level"], "data": [[7, "Subang Jaya", 898.0, "Partial", 3, "Apartment", 1.2, "High"], [33, "Petaling Jaya", 981.8, "Full", 3, "Apartment", 1.9, "Mid"], [13, "Subang Jaya", 1076.6, "Partial", 2, "Condo", 1.1, "Low"]]}

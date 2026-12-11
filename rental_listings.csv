@@ -1,0 +1,1201 @@
+listing_id,age_years,area,size_sqft,furnishing,bedrooms,property_type,distance_lrt_km,floor_level,monthly_rent_rm
+L0002,27,Subang Jaya,1468.6,Full,5,Condo,5.2,High,3939.0
+L0003,11,Petaling Jaya,914.5,Unfurnished,3,Apartment,2.1,High,2367.0
+L0004,11,Subang Jaya,1048.6,Unfurnished,3,Service Residence,3.5,High,2834.0
+L0005,14,Kepong,1110.0,Partial,4,Service Residence,2.8,Mid,2546.0
+L0006,20,Petaling Jaya,821.1,Full,2,Condo,0.7,Mid,2791.0
+L0007,19,Kepong,647.5,Unfurnished,3,Apartment,2.5,High,1214.0
+L0008,2,Subang Jaya,1064.4,Full,3,Condo,3.7,Mid,3392.0
+L0009,9,Kepong,1062.2,Partial,3,Service Residence,8.8,High,2844.0
+L0011,4,Cheras,744.9,Unfurnished,1,Service Residence,1.4,Low,1749.0
+L0012,2,Cheras,651.8,Unfurnished,2,Service Residence,3.8,Low,1677.0
+L0013,9,Petaling Jaya,1131.4,Full,3,Apartment,4.8,High,3606.0
+L0014,9,Subang Jaya,567.2,Partial,2,Condo,3.2,High,1990.0
+L0016,4,Subang Jaya,1010.3,Partial,3,Condo,1.1,High,3361.0
+L0017,2,Petaling Jaya,970.8,Unfurnished,2,Apartment,0.3,Mid,2988.0
+L0019,4,Kepong,1121.8,Partial,3,Apartment,1.0,Mid,2321.0
+L0020,3,Setapak,810.8,Full,2,Apartment,1.1,Mid,2007.0
+L0021,21,Cheras,944.9,Full,3,Service Residence,2.6,Mid,2506.0
+L0022,10,Petaling Jaya,1310.9,Full,4,Service Residence,1.1,Mid,5123.0
+L0023,10,Kepong,869.3,Unfurnished,3,Service Residence,1.3,Mid,1889.0
+L0025,4,Cheras,1331.5,Unfurnished,4,Condo,3.7,Mid,2991.0
+L0026,9,Subang Jaya,545.1,Partial,2,Apartment,1.3,High,1708.0
+L0027,6,Subang Jaya,916.3,Unfurnished,2,Condo,6.5,Low,2343.0
+L0028,10,Kepong,1037.9,Partial,3,Condo,1.9,Low,2048.0
+L0029,5,Kepong,1088.9,Partial,3,Condo,1.0,Low,2261.0
+L0030,5,Kepong,761.8,Full,2,Condo,2.2,Mid,2046.0
+L0031,3,Subang Jaya,1129.3,Full,3,Condo,1.7,Low,3588.0
+L0032,20,Kepong,420.0,Partial,2,Condo,1.4,Low,998.0
+L0034,8,Subang Jaya,1234.6,Partial,3,Service Residence,7.1,Low,3958.0
+L0035,12,Subang Jaya,1388.8,Partial,4,Condo,5.7,Mid,3955.0
+L0036,11,Subang Jaya,904.2,Partial,3,Condo,2.5,Low,2523.0
+L0037,12,Subang Jaya,732.3,Full,3,Condo,9.2,Mid,2347.0
+L0038,12,Kepong,1082.8,Partial,3,Service Residence,2.1,Mid,2338.0
+L0039,12,Subang Jaya,1106.1,Partial,3,Condo,4.6,High,3194.0
+L0040,10,Petaling Jaya,863.7,Unfurnished,2,Service Residence,1.1,Mid,2823.0
+L0041,8,Subang Jaya,712.3,Unfurnished,2,Service Residence,2.6,Mid,2163.0
+L0042,12,Cheras,1103.8,Unfurnished,3,Condo,2.6,Mid,2479.0
+L0043,12,Petaling Jaya,841.7,Unfurnished,2,Service Residence,3.5,Low,2405.0
+L0044,28,Cheras,1117.2,Partial,2,Apartment,2.5,Mid,2309.0
+L0045,18,Kepong,972.3,Partial,4,Condo,2.9,Low,2099.0
+L0048,7,Petaling Jaya,420.0,Partial,1,Condo,6.6,Mid,1416.0
+L0049,7,Cheras,742.8,Full,3,Service Residence,1.1,Mid,2230.0
+L0050,16,Kepong,612.7,Partial,2,Apartment,4.8,High,1502.0
+L0052,1,Setapak,938.8,Partial,3,Condo,2.6,Mid,2407.0
+L0053,9,Cheras,801.2,Full,2,Condo,0.3,High,2412.0
+L0055,5,Setapak,444.4,Full,2,Apartment,0.9,High,1297.0
+L0056,12,Cheras,683.6,Partial,2,Service Residence,4.1,Mid,1680.0
+L0057,7,Setapak,1298.8,Unfurnished,4,Condo,0.7,High,3308.0
+L0059,23,Subang Jaya,851.4,Unfurnished,2,Service Residence,2.7,High,1945.0
+L0060,7,Cheras,467.4,Partial,3,Apartment,0.8,High,1297.0
+L0061,10,Cheras,807.8,Partial,2,Condo,0.5,Low,2188.0
+L0063,11,Cheras,1502.7,Full,4,Service Residence,0.3,Mid,4750.0
+L0064,23,Subang Jaya,914.6,Partial,3,Apartment,0.3,Mid,2405.0
+L0065,5,Subang Jaya,420.0,Unfurnished,1,Condo,1.3,Mid,1317.0
+L0066,8,Subang Jaya,1261.7,Partial,5,Condo,1.5,High,3853.0
+L0068,15,Cheras,863.5,Full,3,Condo,2.0,Mid,2187.0
+L0069,22,Subang Jaya,847.2,Full,2,Apartment,2.0,Mid,2206.0
+L0071,14,Petaling Jaya,1307.6,Partial,4,Service Residence,2.1,High,4316.0
+L0072,0,Subang Jaya,1008.9,Partial,2,Condo,1.6,Mid,2972.0
+L0073,6,Subang Jaya,1108.0,Full,4,Condo,0.6,Mid,3991.0
+L0074,2,Cheras,986.5,Full,3,Service Residence,3.5,High,3052.0
+L0076,2,Petaling Jaya,763.9,Partial,1,Condo,0.6,Low,2680.0
+L0077,6,Setapak,834.4,Full,3,Service Residence,3.5,High,2472.0
+L0078,18,Subang Jaya,803.7,Full,1,Condo,0.5,High,2775.0
+L0079,6,Cheras,1031.9,Full,4,Condo,8.2,Low,3061.0
+L0081,2,Setapak,1015.9,Partial,3,Service Residence,1.5,Low,2872.0
+L0082,17,Subang Jaya,676.3,Partial,2,Service Residence,2.4,Mid,1816.0
+L0083,0,Kepong,972.9,Partial,3,Condo,0.8,Low,2414.0
+L0084,4,Cheras,956.6,Unfurnished,3,Service Residence,1.9,High,2622.0
+L0085,8,Petaling Jaya,465.8,Partial,1,Condo,2.1,Low,1661.0
+L0086,7,Kepong,965.9,Full,3,Apartment,6.1,High,2114.0
+L0087,4,Subang Jaya,1118.9,Full,4,Apartment,2.2,Low,3558.0
+L0090,5,Kepong,487.7,Full,2,Service Residence,1.1,Mid,1515.0
+L0091,6,Petaling Jaya,1327.8,Unfurnished,4,Apartment,4.7,High,3605.0
+L0092,7,Cheras,1035.9,Unfurnished,4,Apartment,0.4,Mid,2353.0
+L0093,11,Setapak,856.6,Unfurnished,3,Condo,1.8,Mid,1946.0
+L0095,12,Setapak,789.9,Full,3,Apartment,0.2,High,1869.0
+L0096,2,Kepong,1009.5,Unfurnished,4,Service Residence,1.4,Low,2471.0
+L0098,14,Kepong,915.1,Unfurnished,3,Apartment,0.7,Mid,1740.0
+L0099,12,Subang Jaya,1478.7,Partial,4,Service Residence,3.7,High,4495.0
+L0100,18,Cheras,827.8,Unfurnished,3,Condo,2.3,Mid,1993.0
+L0101,18,Subang Jaya,1183.3,Full,4,Apartment,1.5,Low,3867.0
+L0107,8,Cheras,850.3,Partial,3,Apartment,2.3,Mid,2199.0
+L0109,15,Cheras,1061.9,Unfurnished,3,Apartment,0.7,Low,2266.0
+L0110,8,Subang Jaya,965.1,Full,4,Service Residence,2.2,Low,3460.0
+L0111,22,Subang Jaya,679.9,Full,2,Apartment,1.5,High,2302.0
+L0112,6,Setapak,989.5,Unfurnished,4,Condo,0.8,High,2567.0
+L0113,5,Kepong,683.9,Partial,1,Condo,1.1,High,1737.0
+L0114,5,Cheras,810.6,Unfurnished,3,Apartment,1.8,Mid,1602.0
+L0115,7,Subang Jaya,1149.7,Partial,3,Condo,2.0,High,3517.0
+L0116,23,Petaling Jaya,1204.1,Unfurnished,3,Apartment,5.3,High,2985.0
+L0117,9,Subang Jaya,658.7,Unfurnished,2,Apartment,1.2,High,1872.0
+L0119,25,Setapak,676.3,Unfurnished,2,Service Residence,0.8,High,1677.0
+L0120,9,Petaling Jaya,632.2,Unfurnished,2,Condo,1.4,Low,1851.0
+L0121,4,Petaling Jaya,1075.6,Unfurnished,3,Service Residence,2.1,High,3443.0
+L0122,8,Cheras,420.0,Unfurnished,1,Service Residence,2.8,High,963.0
+L0123,24,Subang Jaya,1005.8,Partial,3,Service Residence,2.6,Mid,3033.0
+L0124,1,Subang Jaya,1213.2,Full,4,Condo,0.9,Low,4373.0
+L0125,2,Setapak,683.6,Full,2,Condo,3.2,Low,2083.0
+L0126,9,Cheras,548.2,Full,2,Service Residence,0.6,High,2246.0
+L0127,9,Petaling Jaya,1128.7,Partial,3,Apartment,8.0,Low,3101.0
+L0131,11,Subang Jaya,666.8,Partial,1,Apartment,0.4,High,2174.0
+L0132,8,Kepong,656.8,Full,2,Apartment,2.5,Low,1500.0
+L0134,12,Subang Jaya,595.3,Full,1,Service Residence,1.5,Low,2071.0
+L0135,14,Subang Jaya,865.9,Partial,3,Apartment,1.5,Mid,2607.0
+L0137,12,Kepong,1301.9,Partial,5,Condo,2.6,High,2988.0
+L0138,18,Petaling Jaya,759.2,Partial,3,Service Residence,1.1,High,2485.0
+L0139,23,Subang Jaya,1031.7,Unfurnished,4,Service Residence,2.6,Low,2644.0
+L0140,18,Cheras,945.9,Full,4,Condo,4.4,Mid,2490.0
+L0141,8,Subang Jaya,728.4,Unfurnished,2,Condo,0.7,High,2293.0
+L0142,21,Petaling Jaya,604.4,Partial,2,Apartment,6.5,Mid,1675.0
+L0143,0,Setapak,892.2,Partial,3,Condo,2.3,Mid,1914.0
+L0144,13,Petaling Jaya,953.9,Partial,2,Condo,0.7,Mid,2990.0
+L0145,1,Cheras,818.1,Partial,3,Condo,2.4,High,2108.0
+L0146,4,Subang Jaya,779.7,Full,3,Condo,1.6,Mid,2715.0
+L0147,8,Subang Jaya,700.0,Partial,2,Condo,0.9,High,2198.0
+L0149,11,Petaling Jaya,592.0,Partial,2,Apartment,0.6,Mid,1968.0
+L0150,2,Petaling Jaya,933.5,Partial,3,Service Residence,1.7,High,3305.0
+L0151,5,Setapak,794.4,Full,2,Condo,0.3,High,2536.0
+L0152,24,Petaling Jaya,907.1,Full,3,Condo,1.8,Low,2889.0
+L0153,12,Subang Jaya,1096.1,Partial,3,Service Residence,1.5,Mid,3272.0
+L0154,5,Setapak,803.4,Unfurnished,3,Service Residence,1.9,Low,1951.0
+L0155,1,Kepong,420.0,Partial,1,Service Residence,5.7,Mid,1324.0
+L0156,6,Cheras,805.1,Full,2,Apartment,2.1,Low,2184.0
+L0157,7,Cheras,420.0,Full,1,Service Residence,1.6,Low,1663.0
+L0158,16,Cheras,1056.7,Full,3,Condo,1.2,High,3096.0
+L0159,11,Subang Jaya,579.7,Partial,1,Apartment,3.0,High,1763.0
+L0160,12,Petaling Jaya,1238.9,Partial,3,Service Residence,1.8,Mid,3872.0
+L0161,9,Subang Jaya,871.1,Partial,2,Condo,3.6,Low,2515.0
+L0162,4,Setapak,1129.5,Full,3,Apartment,2.4,Mid,2891.0
+L0163,9,Kepong,959.6,Full,3,Service Residence,10.2,High,2629.0
+L0164,13,Kepong,898.3,Partial,3,Condo,2.3,Low,1800.0
+L0165,18,Setapak,667.5,Unfurnished,3,Condo,1.7,Low,1159.0
+L0166,11,Kepong,746.2,Partial,2,Service Residence,2.7,High,1838.0
+L0167,11,Petaling Jaya,1375.8,Partial,4,Apartment,0.5,Mid,4213.0
+L0168,13,Petaling Jaya,668.5,Full,2,Apartment,2.8,Mid,2297.0
+L0169,8,Setapak,931.6,Unfurnished,3,Condo,3.1,Mid,2199.0
+L0170,12,Cheras,811.5,Unfurnished,2,Condo,2.0,Low,1994.0
+L0171,9,Kepong,1043.7,Full,3,Condo,3.2,High,3006.0
+L0172,18,Subang Jaya,549.8,Full,2,Condo,5.7,Mid,1823.0
+L0174,10,Cheras,947.6,Full,2,Apartment,2.0,Low,2462.0
+L0175,7,Cheras,1361.6,Partial,4,Condo,3.0,Mid,3291.0
+L0176,16,Subang Jaya,751.8,Full,2,Apartment,0.7,High,2506.0
+L0177,6,Kepong,1116.8,Full,3,Condo,3.4,High,2802.0
+L0178,5,Cheras,1213.0,Partial,4,Condo,4.6,High,3069.0
+L0179,21,Setapak,1195.2,Unfurnished,3,Service Residence,0.8,High,2437.0
+L0180,12,Cheras,1002.5,Full,3,Condo,1.9,High,3020.0
+L0181,19,Setapak,1292.0,Unfurnished,3,Service Residence,4.6,High,2942.0
+L0182,16,Petaling Jaya,888.8,Unfurnished,4,Service Residence,0.7,Low,3142.0
+L0183,3,Kepong,861.3,Partial,2,Apartment,1.9,High,1701.0
+L0184,4,Petaling Jaya,914.3,Partial,2,Condo,0.9,High,3203.0
+L0185,0,Setapak,942.5,Full,3,Condo,4.8,Low,2554.0
+L0186,8,Petaling Jaya,1147.8,Full,3,Apartment,2.3,Mid,3612.0
+L0188,2,Petaling Jaya,1013.4,Full,2,Condo,1.4,Low,3609.0
+L0189,28,Setapak,1106.9,Full,3,Condo,2.0,Mid,2642.0
+L0190,23,Setapak,803.4,Partial,4,Apartment,4.4,High,1746.0
+L0191,9,Subang Jaya,1004.7,Partial,3,Apartment,1.2,Low,3117.0
+L0192,13,Cheras,768.9,Partial,1,Condo,0.8,High,2093.0
+L0194,12,Subang Jaya,742.0,Unfurnished,2,Apartment,1.2,Mid,1777.0
+L0195,4,Subang Jaya,883.5,Full,2,Service Residence,0.5,Mid,3477.0
+L0196,5,Petaling Jaya,1276.7,Partial,3,Apartment,4.0,High,3807.0
+L0198,4,Subang Jaya,1199.7,Partial,5,Service Residence,2.1,Mid,4077.0
+L0199,31,Kepong,525.3,Full,1,Condo,0.2,Mid,1555.0
+L0200,19,Kepong,697.2,Unfurnished,2,Condo,1.2,Mid,1328.0
+L0202,26,Cheras,1200.2,Partial,4,Apartment,0.6,High,2989.0
+L0203,17,Petaling Jaya,788.0,Partial,2,Condo,1.6,High,2343.0
+L0204,21,Subang Jaya,603.1,Unfurnished,2,Apartment,0.8,Low,1501.0
+L0205,26,Kepong,1151.0,Partial,3,Service Residence,7.1,Low,2598.0
+L0206,9,Petaling Jaya,799.4,Unfurnished,2,Apartment,5.1,Low,1942.0
+L0207,8,Kepong,1345.9,Full,5,Condo,3.8,Mid,3303.0
+L0209,3,Cheras,420.0,Full,1,Service Residence,4.5,Low,1114.0
+L0210,19,Petaling Jaya,915.0,Partial,3,Service Residence,0.5,Low,3104.0
+L0211,5,Petaling Jaya,923.3,Partial,3,Service Residence,3.2,Low,2960.0
+L0212,9,Setapak,922.2,Unfurnished,3,Service Residence,2.9,High,2507.0
+L0213,21,Petaling Jaya,1053.6,Partial,2,Condo,0.4,High,3127.0
+L0215,9,Cheras,1332.7,Unfurnished,4,Condo,4.0,Mid,3233.0
+L0216,33,Petaling Jaya,981.8,Full,3,Apartment,1.9,Mid,2826.0
+L0217,12,Setapak,610.7,Full,2,Apartment,0.8,Low,1445.0
+L0218,7,Setapak,1030.9,Unfurnished,4,Service Residence,0.6,Mid,2698.0
+L0219,13,Petaling Jaya,747.6,Partial,3,Service Residence,1.6,Mid,2657.0
+L0220,26,Cheras,1202.2,Full,4,Condo,2.3,High,3143.0
+L0221,11,Subang Jaya,420.0,Full,1,Service Residence,0.9,Mid,1557.0
+L0222,25,Subang Jaya,1198.4,Unfurnished,4,Condo,0.4,Mid,3290.0
+L0223,9,Kepong,769.8,Unfurnished,3,Service Residence,2.4,Low,1671.0
+L0224,11,Setapak,528.7,Partial,2,Condo,1.1,Low,1479.0
+L0226,13,Subang Jaya,1205.8,Unfurnished,2,Condo,0.6,Low,3470.0
+L0228,3,Cheras,420.0,Partial,1,Apartment,1.0,Low,1088.0
+L0229,7,Kepong,697.3,Partial,2,Condo,1.1,Mid,1508.0
+L0230,9,Setapak,420.0,Full,3,Condo,1.8,Mid,1396.0
+L0231,16,Petaling Jaya,711.5,Partial,1,Condo,0.3,High,2265.0
+L0232,15,Cheras,920.7,Partial,3,Service Residence,1.9,Mid,2460.0
+L0233,3,Setapak,544.0,Unfurnished,1,Service Residence,2.6,High,1323.0
+L0235,8,Cheras,599.1,Unfurnished,2,Service Residence,2.5,Mid,1592.0
+L0236,34,Setapak,453.4,Unfurnished,2,Apartment,2.3,Mid,783.0
+L0237,7,Kepong,874.8,Unfurnished,2,Condo,1.1,Mid,1659.0
+L0238,4,Setapak,975.4,Full,4,Condo,6.5,Low,2496.0
+L0240,7,Subang Jaya,890.0,Full,3,Service Residence,0.4,Mid,3309.0
+L0241,6,Cheras,1258.7,Full,4,Condo,0.5,Mid,3862.0
+L0242,15,Subang Jaya,729.5,Unfurnished,2,Service Residence,3.9,Low,2125.0
+L0243,3,Setapak,861.7,Unfurnished,3,Condo,1.0,Low,1887.0
+L0244,5,Setapak,1086.8,Unfurnished,3,Service Residence,4.4,High,2809.0
+L0246,10,Setapak,1128.1,Unfurnished,3,Condo,3.3,Mid,2408.0
+L0247,2,Setapak,711.7,Unfurnished,2,Apartment,0.2,High,1635.0
+L0248,17,Setapak,868.9,Unfurnished,4,Service Residence,5.2,Mid,2301.0
+L0249,35,Petaling Jaya,550.8,Full,3,Condo,3.1,Mid,1739.0
+L0250,12,Petaling Jaya,951.8,Partial,2,Apartment,0.4,Mid,3033.0
+L0251,7,Petaling Jaya,959.8,Partial,1,Condo,1.4,Mid,3250.0
+L0254,5,Petaling Jaya,995.4,Full,4,Condo,1.7,High,3494.0
+L0256,7,Kepong,1126.5,Unfurnished,4,Apartment,3.7,High,2064.0
+L0257,22,Cheras,649.7,Partial,2,Condo,1.5,High,1554.0
+L0258,17,Subang Jaya,934.2,Full,3,Apartment,2.2,Mid,2779.0
+L0259,4,Setapak,1061.5,Partial,3,Service Residence,1.8,Mid,3005.0
+L0260,16,Subang Jaya,757.2,Partial,3,Condo,0.7,Mid,2482.0
+L0261,14,Cheras,546.8,Unfurnished,1,Apartment,2.5,High,1138.0
+L0262,4,Kepong,420.0,Unfurnished,1,Condo,1.3,High,1389.0
+L0264,8,Cheras,1143.0,Partial,4,Apartment,1.5,Mid,2778.0
+L0265,8,Kepong,1329.4,Full,4,Condo,2.8,Mid,3402.0
+L0266,6,Cheras,753.3,Partial,1,Service Residence,2.2,Low,2270.0
+L0268,11,Petaling Jaya,1295.9,Partial,4,Service Residence,0.9,Low,4454.0
+L0269,3,Subang Jaya,1143.6,Unfurnished,3,Service Residence,7.7,Low,3278.0
+L0270,29,Kepong,1210.0,Unfurnished,3,Service Residence,0.6,High,2583.0
+L0271,9,Cheras,1157.6,Full,4,Apartment,0.7,Low,3388.0
+L0272,6,Subang Jaya,868.2,Unfurnished,3,Apartment,5.7,Mid,2147.0
+L0273,20,Subang Jaya,1119.4,Partial,2,Condo,0.7,Low,3408.0
+L0274,22,Kepong,860.5,Partial,4,Condo,1.7,Low,1780.0
+L0275,5,Subang Jaya,745.2,Full,3,Condo,2.2,Mid,2620.0
+L0278,27,Cheras,1424.3,Partial,3,Apartment,3.6,Mid,2804.0
+L0279,6,Subang Jaya,519.4,Unfurnished,1,Condo,1.6,Low,1683.0
+L0280,7,Kepong,946.8,Full,2,Condo,1.6,Mid,2157.0
+L0281,27,Setapak,420.0,Unfurnished,1,Condo,1.3,Mid,726.0
+L0282,18,Kepong,885.2,Partial,2,Condo,1.4,High,1785.0
+L0283,16,Kepong,917.3,Full,2,Apartment,0.6,Mid,2187.0
+L0285,33,Cheras,1042.5,Partial,3,Condo,2.8,Low,2337.0
+L0286,12,Subang Jaya,762.8,Full,3,Apartment,2.6,Low,2150.0
+L0287,0,Petaling Jaya,1058.8,Full,3,Apartment,2.7,Low,3513.0
+L0288,6,Cheras,1217.1,Unfurnished,4,Apartment,1.0,Low,2708.0
+L0290,21,Petaling Jaya,1302.0,Full,3,Condo,1.1,Mid,3996.0
+L0291,16,Petaling Jaya,939.4,Partial,3,Service Residence,1.5,High,3318.0
+L0292,14,Kepong,530.8,Partial,2,Apartment,1.2,Mid,1041.0
+L0293,4,Cheras,856.5,Partial,1,Service Residence,1.9,Low,2505.0
+L0294,11,Subang Jaya,1021.7,Unfurnished,3,Apartment,1.8,Low,2424.0
+L0296,13,Setapak,679.2,Unfurnished,1,Condo,2.5,Low,1462.0
+L0297,4,Cheras,971.6,Partial,2,Condo,1.3,Mid,2676.0
+L0298,15,Subang Jaya,738.1,Partial,2,Service Residence,1.8,Low,2273.0
+L0299,11,Setapak,1107.4,Partial,3,Condo,1.1,High,2712.0
+L0300,3,Setapak,989.4,Unfurnished,4,Condo,1.6,Mid,2196.0
+L0301,8,Subang Jaya,920.6,Unfurnished,2,Condo,2.6,Mid,2464.0
+L0302,15,Setapak,1050.3,Full,2,Apartment,3.9,Mid,2190.0
+L0303,16,Subang Jaya,817.8,Partial,3,Condo,2.4,Low,2417.0
+L0304,7,Subang Jaya,865.0,Full,3,Apartment,8.1,High,2777.0
+L0305,14,Cheras,756.9,Partial,3,Condo,1.8,Low,2063.0
+L0306,0,Subang Jaya,1102.7,Unfurnished,4,Condo,6.9,Low,2942.0
+L0307,9,Petaling Jaya,1164.7,Unfurnished,3,Apartment,8.3,Mid,2917.0
+L0308,9,Setapak,480.0,Unfurnished,2,Apartment,0.1,Mid,1448.0
+L0310,9,Subang Jaya,941.1,Full,3,Condo,0.5,Low,3391.0
+L0311,11,Cheras,796.3,Full,1,Condo,2.0,Mid,2057.0
+L0312,13,Petaling Jaya,981.4,Full,3,Condo,1.0,Mid,3180.0
+L0313,2,Kepong,508.4,Partial,2,Apartment,2.1,High,1305.0
+L0314,15,Petaling Jaya,1142.3,Partial,4,Service Residence,0.5,Low,3820.0
+L0316,18,Subang Jaya,1563.1,Unfurnished,4,Condo,6.3,Low,4068.0
+L0317,7,Petaling Jaya,1082.9,Unfurnished,3,Apartment,4.1,Low,2840.0
+L0318,11,Kepong,779.2,Full,2,Apartment,4.9,High,1538.0
+L0319,4,Petaling Jaya,1080.6,Unfurnished,4,Condo,2.9,Low,2841.0
+L0320,6,Cheras,899.9,Full,3,Apartment,0.5,High,2679.0
+L0321,27,Petaling Jaya,1382.3,Full,4,Condo,0.7,Mid,4288.0
+L0322,4,Subang Jaya,835.0,Full,2,Condo,0.6,High,2887.0
+L0323,9,Petaling Jaya,1172.5,Partial,4,Service Residence,2.2,Mid,3922.0
+L0324,4,Cheras,420.0,Partial,1,Apartment,0.8,Low,1079.0
+L0325,13,Kepong,578.6,Partial,3,Apartment,0.6,Mid,1333.0
+L0326,8,Subang Jaya,945.9,Partial,3,Condo,1.3,Low,3095.0
+L0327,1,Subang Jaya,746.9,Partial,2,Condo,0.5,Mid,2399.0
+L0328,0,Subang Jaya,699.5,Partial,3,Condo,1.6,Low,2185.0
+L0329,18,Cheras,557.8,Partial,3,Apartment,0.5,High,1682.0
+L0330,13,Kepong,924.5,Unfurnished,3,Apartment,1.3,Mid,1696.0
+L0331,9,Subang Jaya,902.9,Partial,3,Service Residence,2.1,High,3211.0
+L0332,7,Subang Jaya,699.9,Partial,2,Condo,5.3,High,2101.0
+L0333,1,Subang Jaya,768.7,Full,3,Apartment,2.9,Mid,2482.0
+L0334,4,Petaling Jaya,681.2,Full,2,Condo,1.2,High,2547.0
+L0335,5,Cheras,445.8,Full,1,Service Residence,3.0,Low,1437.0
+L0337,3,Petaling Jaya,1192.2,Unfurnished,4,Service Residence,1.9,Low,3478.0
+L0339,4,Cheras,793.0,Partial,2,Condo,0.9,Mid,2154.0
+L0340,29,Petaling Jaya,1097.2,Partial,4,Condo,2.8,High,2959.0
+L0341,6,Setapak,878.3,Partial,2,Service Residence,1.2,Mid,2365.0
+L0342,12,Setapak,773.7,Partial,3,Condo,2.7,Low,1786.0
+L0343,19,Petaling Jaya,1272.1,Partial,2,Condo,2.2,Mid,3627.0
+L0344,22,Petaling Jaya,904.1,Partial,4,Apartment,12.0,Low,2083.0
+L0345,13,Cheras,1205.4,Partial,4,Service Residence,1.0,Low,3588.0
+L0346,19,Subang Jaya,1007.2,Full,3,Condo,1.9,Low,3075.0
+L0347,6,Setapak,1036.2,Full,2,Condo,2.3,Mid,2656.0
+L0348,11,Cheras,771.4,Unfurnished,2,Condo,0.6,Low,1766.0
+L0351,1,Petaling Jaya,934.7,Full,3,Service Residence,0.4,Mid,3746.0
+L0352,5,Petaling Jaya,1177.8,Partial,3,Service Residence,2.3,Low,3932.0
+L0354,4,Subang Jaya,462.0,Partial,1,Service Residence,1.1,High,1643.0
+L0357,5,Petaling Jaya,851.9,Unfurnished,2,Service Residence,2.9,Low,2788.0
+L0358,10,Cheras,1333.3,Full,5,Apartment,1.0,Low,3775.0
+L0359,11,Setapak,944.2,Full,3,Condo,9.7,Mid,2239.0
+L0360,2,Petaling Jaya,962.0,Partial,4,Apartment,4.9,Low,2493.0
+L0361,4,Cheras,997.5,Unfurnished,4,Apartment,7.4,High,2050.0
+L0362,11,Cheras,1190.9,Partial,4,Service Residence,2.2,Mid,3097.0
+L0363,18,Cheras,1044.1,Partial,3,Condo,5.1,High,2546.0
+L0365,20,Cheras,521.4,Full,1,Condo,0.5,Low,1564.0
+L0366,10,Cheras,1204.7,Partial,3,Condo,1.2,Mid,2865.0
+L0367,17,Petaling Jaya,975.3,Full,3,Apartment,1.1,High,2902.0
+L0368,6,Setapak,850.9,Partial,3,Service Residence,4.1,Mid,2234.0
+L0369,6,Petaling Jaya,1059.8,Full,2,Apartment,1.7,Mid,3443.0
+L0370,1,Cheras,903.4,Partial,1,Apartment,2.1,High,2209.0
+L0371,11,Subang Jaya,1137.9,Partial,3,Apartment,4.8,Low,3115.0
+L0372,3,Kepong,504.8,Full,2,Apartment,2.5,High,1586.0
+L0373,0,Cheras,1006.9,Partial,3,Apartment,2.0,High,2430.0
+L0374,32,Cheras,794.1,Partial,2,Apartment,2.5,High,1644.0
+L0375,5,Setapak,892.6,Partial,2,Apartment,1.7,Mid,1903.0
+L0377,2,Subang Jaya,906.1,Unfurnished,3,Apartment,0.8,Mid,2821.0
+L0378,3,Cheras,653.3,Full,2,Condo,1.7,Mid,2072.0
+L0379,0,Subang Jaya,501.0,Partial,1,Condo,2.0,Mid,1367.0
+L0380,34,Setapak,451.2,Unfurnished,2,Condo,1.0,Low,1061.0
+L0382,13,Subang Jaya,962.2,Partial,3,Apartment,1.6,High,2405.0
+L0383,8,Setapak,420.0,Partial,1,Apartment,3.3,High,1147.0
+L0384,13,Subang Jaya,420.0,Full,2,Condo,1.6,High,1480.0
+L0385,3,Cheras,1189.6,Partial,4,Condo,2.1,Mid,2931.0
+L0386,31,Subang Jaya,974.0,Full,2,Apartment,4.2,Low,2287.0
+L0387,2,Cheras,874.4,Unfurnished,2,Apartment,3.0,Mid,1694.0
+L0388,0,Cheras,1264.6,Full,4,Service Residence,1.2,Low,3884.0
+L0389,18,Cheras,1101.3,Full,3,Condo,1.9,High,3092.0
+L0391,1,Setapak,1294.2,Partial,4,Service Residence,6.1,High,3478.0
+L0393,6,Kepong,986.0,Partial,3,Apartment,1.3,Low,2323.0
+L0394,26,Cheras,1098.5,Unfurnished,4,Service Residence,1.5,Mid,2534.0
+L0395,20,Petaling Jaya,576.8,Full,2,Condo,3.4,High,2175.0
+L0397,7,Kepong,622.1,Unfurnished,2,Apartment,2.3,Low,1139.0
+L0398,1,Cheras,1178.1,Partial,3,Apartment,1.9,High,2721.0
+L0399,15,Subang Jaya,803.9,Partial,2,Service Residence,6.4,Mid,2393.0
+L0400,20,Petaling Jaya,1354.0,Unfurnished,4,Condo,3.4,High,3850.0
+L0401,19,Cheras,907.2,Partial,3,Condo,0.8,Low,2424.0
+L0402,10,Subang Jaya,634.1,Partial,2,Service Residence,1.5,High,2072.0
+L0407,4,Subang Jaya,1111.7,Full,4,Service Residence,1.2,Low,4304.0
+L0409,21,Petaling Jaya,991.2,Full,3,Service Residence,2.3,High,3256.0
+L0410,11,Cheras,747.5,Full,2,Apartment,7.7,Mid,1748.0
+L0411,28,Petaling Jaya,572.1,Partial,2,Condo,2.2,Low,1641.0
+L0412,7,Setapak,964.9,Unfurnished,3,Condo,2.0,Mid,1996.0
+L0413,5,Subang Jaya,1294.1,Partial,3,Condo,1.1,High,4011.0
+L0414,4,Petaling Jaya,889.4,Full,2,Condo,0.9,High,3219.0
+L0415,8,Subang Jaya,801.7,Full,2,Condo,4.7,Mid,2658.0
+L0416,11,Petaling Jaya,684.3,Partial,2,Condo,1.3,Mid,2207.0
+L0417,13,Subang Jaya,920.7,Partial,2,Service Residence,3.9,Mid,2736.0
+L0418,12,Cheras,848.9,Unfurnished,3,Condo,2.0,Low,1951.0
+L0419,6,Cheras,1097.1,Full,3,Apartment,1.8,Mid,2812.0
+L0420,5,Subang Jaya,1138.6,Unfurnished,4,Service Residence,1.9,High,3501.0
+L0421,5,Petaling Jaya,743.4,Partial,2,Condo,2.0,Mid,2460.0
+L0422,11,Subang Jaya,1137.6,Partial,5,Service Residence,1.1,Low,3874.0
+L0423,5,Subang Jaya,904.3,Full,2,Apartment,3.5,Mid,2741.0
+L0424,14,Cheras,459.4,Full,1,Service Residence,2.3,Mid,1451.0
+L0425,35,Setapak,654.6,Full,2,Service Residence,3.2,High,1849.0
+L0426,22,Petaling Jaya,989.5,Unfurnished,4,Condo,3.4,Mid,2479.0
+L0427,5,Petaling Jaya,744.4,Full,3,Apartment,0.9,Mid,2547.0
+L0428,24,Petaling Jaya,1194.3,Unfurnished,4,Condo,2.1,High,3329.0
+L0429,12,Cheras,964.6,Partial,3,Service Residence,0.9,Mid,2801.0
+L0430,23,Petaling Jaya,719.1,Full,1,Condo,2.1,Low,2039.0
+L0431,6,Cheras,1006.0,Unfurnished,3,Apartment,2.1,Mid,2055.0
+L0432,4,Subang Jaya,677.7,Full,2,Condo,2.1,Mid,2388.0
+L0433,5,Setapak,964.5,Unfurnished,3,Condo,4.0,Mid,1953.0
+L0434,19,Setapak,608.5,Unfurnished,2,Apartment,3.0,Low,996.0
+L0436,4,Cheras,1105.2,Full,4,Condo,0.8,High,3655.0
+L0438,14,Setapak,795.5,Unfurnished,2,Apartment,6.6,Mid,1306.0
+L0439,8,Setapak,1392.2,Partial,3,Condo,2.2,Low,3126.0
+L0440,11,Cheras,859.3,Partial,3,Apartment,2.9,Low,1652.0
+L0441,12,Petaling Jaya,441.9,Unfurnished,1,Apartment,3.2,Low,1215.0
+L0442,20,Cheras,420.0,Partial,1,Condo,1.0,Low,887.0
+L0443,0,Subang Jaya,965.5,Unfurnished,3,Service Residence,1.7,High,3047.0
+L0445,4,Kepong,849.8,Unfurnished,3,Service Residence,0.6,Low,2182.0
+L0446,34,Cheras,778.3,Unfurnished,3,Condo,0.7,High,1565.0
+L0447,9,Kepong,1277.0,Unfurnished,4,Apartment,2.2,Low,2298.0
+L0448,12,Subang Jaya,1033.4,Full,4,Condo,2.7,High,3426.0
+L0450,8,Subang Jaya,821.8,Full,1,Apartment,0.9,Mid,2528.0
+L0451,7,Cheras,697.8,Unfurnished,2,Service Residence,2.0,High,1847.0
+L0452,25,Cheras,1212.9,Full,4,Apartment,2.0,Mid,2867.0
+L0454,11,Setapak,1063.8,Unfurnished,3,Condo,2.8,Low,2100.0
+L0455,2,Kepong,779.1,Unfurnished,2,Service Residence,5.1,Mid,1808.0
+L0456,14,Kepong,858.9,Unfurnished,3,Condo,6.4,Mid,1695.0
+L0457,16,Cheras,744.7,Full,2,Condo,0.6,Low,2162.0
+L0458,12,Kepong,722.8,Unfurnished,2,Service Residence,1.0,Low,1407.0
+L0459,11,Petaling Jaya,1413.3,Partial,4,Apartment,1.7,High,4183.0
+L0462,5,Cheras,1173.7,Full,3,Apartment,2.1,High,3102.0
+L0463,13,Setapak,776.1,Full,3,Service Residence,6.5,Mid,2272.0
+L0464,5,Cheras,1058.2,Partial,4,Condo,0.4,Low,2696.0
+L0465,10,Kepong,673.4,Unfurnished,3,Condo,1.1,Mid,1656.0
+L0466,8,Setapak,972.4,Unfurnished,3,Condo,3.8,Low,2021.0
+L0467,10,Petaling Jaya,973.0,Full,3,Condo,1.0,Mid,3188.0
+L0468,16,Kepong,806.4,Unfurnished,1,Apartment,5.5,High,1547.0
+L0469,18,Setapak,985.0,Unfurnished,2,Service Residence,1.7,Low,2212.0
+L0470,2,Petaling Jaya,702.1,Unfurnished,1,Service Residence,0.8,High,2326.0
+L0471,17,Petaling Jaya,1244.9,Partial,4,Condo,1.9,High,3804.0
+L0473,6,Kepong,853.5,Full,3,Service Residence,2.3,Mid,2411.0
+L0474,11,Subang Jaya,741.0,Full,2,Condo,1.5,High,2340.0
+L0475,13,Cheras,1177.6,Unfurnished,4,Condo,1.6,Low,2504.0
+L0476,4,Subang Jaya,880.7,Full,3,Condo,1.8,Low,2858.0
+L0477,12,Cheras,831.1,Partial,2,Condo,1.5,High,2179.0
+L0478,15,Setapak,524.7,Partial,2,Service Residence,1.2,Mid,1361.0
+L0480,3,Cheras,1132.6,Partial,4,Service Residence,3.6,Low,3049.0
+L0481,31,Cheras,497.2,Unfurnished,1,Condo,2.0,Mid,1087.0
+L0482,13,Petaling Jaya,1349.6,Full,4,Condo,1.3,Low,4106.0
+L0485,3,Kepong,1137.3,Partial,3,Service Residence,3.6,Mid,2789.0
+L0486,6,Kepong,643.9,Unfurnished,2,Apartment,0.4,Mid,1208.0
+L0487,1,Petaling Jaya,913.2,Partial,3,Service Residence,1.8,High,3304.0
+L0488,3,Subang Jaya,1175.0,Full,3,Apartment,3.2,Low,3525.0
+L0489,24,Kepong,765.8,Partial,3,Service Residence,3.3,Mid,1539.0
+L0490,9,Petaling Jaya,722.3,Unfurnished,2,Condo,1.3,High,2169.0
+L0491,5,Petaling Jaya,866.9,Unfurnished,3,Condo,1.3,Low,2762.0
+L0492,12,Subang Jaya,551.1,Unfurnished,3,Service Residence,3.9,Low,1455.0
+L0493,14,Subang Jaya,667.3,Full,1,Condo,4.4,High,2211.0
+L0494,7,Setapak,871.1,Unfurnished,3,Apartment,1.1,Low,2036.0
+L0495,10,Petaling Jaya,561.5,Unfurnished,2,Apartment,2.3,High,1774.0
+L0497,19,Petaling Jaya,748.2,Partial,1,Apartment,0.6,Mid,2039.0
+L0498,6,Petaling Jaya,967.0,Partial,4,Service Residence,3.5,Mid,3035.0
+L0499,13,Subang Jaya,948.2,Full,3,Service Residence,4.4,High,3187.0
+L0500,4,Setapak,934.3,Partial,3,Condo,3.5,Mid,2102.0
+L0501,14,Subang Jaya,761.5,Unfurnished,1,Condo,3.2,High,2012.0
+L0502,19,Subang Jaya,1222.0,Unfurnished,3,Service Residence,0.4,High,3976.0
+L0503,0,Petaling Jaya,724.6,Partial,4,Service Residence,3.5,Mid,2478.0
+L0504,16,Subang Jaya,1167.2,Full,3,Condo,1.8,High,3950.0
+L0505,2,Setapak,892.7,Full,2,Condo,1.6,High,2381.0
+L0506,23,Setapak,724.3,Unfurnished,1,Condo,2.6,Mid,1313.0
+L0507,3,Petaling Jaya,891.8,Full,3,Condo,0.7,High,3372.0
+L0508,6,Petaling Jaya,1030.3,Full,3,Service Residence,2.5,Low,3860.0
+L0509,4,Setapak,1005.6,Partial,2,Apartment,0.4,Mid,2267.0
+L0510,10,Petaling Jaya,691.8,Full,1,Apartment,7.0,High,2306.0
+L0511,1,Subang Jaya,1095.5,Unfurnished,5,Condo,0.9,Mid,3230.0
+L0512,5,Kepong,1238.7,Partial,5,Service Residence,1.6,Mid,3255.0
+L0513,10,Kepong,1292.4,Unfurnished,4,Condo,1.7,Low,2494.0
+L0514,8,Petaling Jaya,1178.8,Full,4,Service Residence,4.1,Mid,4297.0
+L0515,1,Subang Jaya,837.2,Full,2,Condo,3.0,Low,2556.0
+L0517,8,Cheras,744.6,Unfurnished,3,Service Residence,1.4,Low,2090.0
+L0518,2,Kepong,1031.3,Unfurnished,3,Condo,1.5,Mid,2256.0
+L0519,3,Petaling Jaya,1766.3,Unfurnished,5,Condo,10.0,Low,5078.0
+L0520,20,Cheras,681.1,Partial,1,Condo,2.2,High,1870.0
+L0521,5,Petaling Jaya,1254.8,Unfurnished,4,Condo,3.6,Mid,3815.0
+L0522,15,Kepong,470.9,Full,1,Condo,2.7,High,1553.0
+L0523,24,Petaling Jaya,908.3,Partial,3,Condo,2.7,High,2621.0
+L0525,2,Kepong,646.1,Partial,3,Condo,2.7,Mid,1623.0
+L0526,12,Cheras,610.0,Partial,2,Service Residence,3.0,High,1758.0
+L0527,5,Setapak,977.5,Unfurnished,3,Condo,1.4,High,2125.0
+L0528,10,Kepong,1037.9,Partial,3,Service Residence,1.7,Low,2773.0
+L0529,13,Cheras,447.9,Partial,1,Apartment,0.9,Low,1129.0
+L0533,21,Cheras,580.1,Partial,1,Service Residence,3.4,High,1608.0
+L0535,5,Cheras,605.9,Unfurnished,1,Condo,1.5,Low,1436.0
+L0536,20,Kepong,1029.4,Full,3,Apartment,0.2,Mid,2496.0
+L0537,5,Cheras,838.7,Full,3,Condo,1.9,Low,2521.0
+L0538,16,Subang Jaya,1081.0,Partial,4,Apartment,10.4,Mid,2947.0
+L0539,3,Cheras,512.3,Full,1,Condo,3.4,Mid,1642.0
+L0540,10,Subang Jaya,897.2,Unfurnished,2,Apartment,1.6,Mid,2265.0
+L0541,2,Subang Jaya,1210.9,Partial,3,Service Residence,4.1,High,3973.0
+L0542,13,Subang Jaya,748.2,Unfurnished,3,Apartment,0.8,Mid,1875.0
+L0543,0,Cheras,1011.2,Unfurnished,3,Service Residence,2.2,Mid,2815.0
+L0544,9,Petaling Jaya,517.6,Partial,1,Apartment,1.2,High,1907.0
+L0547,4,Cheras,828.5,Partial,2,Condo,1.2,High,2238.0
+L0548,21,Petaling Jaya,867.6,Full,3,Condo,11.4,Mid,2616.0
+L0550,11,Kepong,1218.9,Full,3,Apartment,5.1,Low,2405.0
+L0551,13,Petaling Jaya,1396.8,Full,4,Apartment,4.0,High,4295.0
+L0552,4,Petaling Jaya,840.5,Partial,2,Service Residence,2.5,Mid,2856.0
+L0554,4,Subang Jaya,1101.5,Partial,3,Condo,2.5,High,3448.0
+L0555,3,Setapak,1053.7,Partial,3,Condo,4.9,High,2670.0
+L0556,10,Subang Jaya,1170.6,Full,5,Condo,2.4,High,3998.0
+L0559,2,Subang Jaya,1014.3,Partial,3,Service Residence,0.7,Low,3576.0
+L0560,6,Setapak,420.0,Partial,2,Service Residence,2.3,Low,1293.0
+L0561,7,Petaling Jaya,1117.3,Full,4,Condo,1.0,Mid,4213.0
+L0562,6,Subang Jaya,1032.8,Partial,3,Apartment,3.3,Low,2880.0
+L0563,14,Petaling Jaya,1682.2,Full,5,Apartment,0.7,High,5480.0
+L0564,4,Setapak,1083.4,Partial,2,Apartment,0.7,High,2491.0
+L0565,5,Cheras,818.3,Unfurnished,3,Apartment,1.8,High,1826.0
+L0567,15,Cheras,772.6,Partial,2,Service Residence,3.7,High,1866.0
+L0568,11,Subang Jaya,1342.0,Partial,4,Condo,2.2,Mid,3796.0
+L0570,5,Petaling Jaya,932.7,Full,2,Condo,0.9,High,3116.0
+L0571,6,Setapak,892.2,Unfurnished,2,Service Residence,1.3,Low,2077.0
+L0572,6,Cheras,1674.5,Full,5,Condo,2.8,High,4565.0
+L0573,12,Setapak,566.1,Unfurnished,1,Condo,4.2,Low,1027.0
+L0574,6,Cheras,963.8,Unfurnished,3,Condo,1.6,Mid,2266.0
+L0575,13,Setapak,1127.1,Partial,3,Service Residence,1.8,Mid,3113.0
+L0576,4,Setapak,1035.6,Unfurnished,4,Condo,2.8,High,2490.0
+L0578,14,Petaling Jaya,1018.7,Partial,3,Apartment,5.4,Low,2801.0
+L0580,19,Petaling Jaya,1181.0,Full,3,Condo,2.5,High,3876.0
+L0581,3,Kepong,1293.3,Partial,4,Apartment,1.4,High,2693.0
+L0582,17,Petaling Jaya,476.3,Full,1,Apartment,2.6,Mid,1279.0
+L0583,4,Cheras,709.0,Unfurnished,3,Apartment,1.7,High,1646.0
+L0585,14,Cheras,489.2,Partial,1,Apartment,3.7,High,1163.0
+L0586,5,Cheras,978.1,Partial,3,Apartment,1.0,Mid,2452.0
+L0589,7,Petaling Jaya,535.6,Partial,1,Condo,0.7,Low,1858.0
+L0590,10,Subang Jaya,782.7,Full,3,Apartment,1.6,Mid,2378.0
+L0591,5,Kepong,1015.7,Partial,4,Condo,0.4,Low,2744.0
+L0592,8,Petaling Jaya,956.8,Unfurnished,2,Service Residence,8.1,Low,2916.0
+L0593,9,Cheras,826.8,Full,3,Condo,1.7,Mid,2376.0
+L0594,2,Setapak,1126.3,Partial,3,Apartment,1.4,Low,2659.0
+L0596,2,Subang Jaya,949.4,Unfurnished,3,Condo,1.9,Mid,2631.0
+L0597,10,Cheras,851.8,Partial,2,Condo,0.9,Low,2095.0
+L0598,6,Petaling Jaya,626.9,Unfurnished,2,Condo,1.2,Mid,1708.0
+L0599,24,Cheras,626.1,Partial,2,Service Residence,1.0,Mid,1689.0
+L0600,7,Subang Jaya,937.6,Full,3,Condo,4.3,Mid,3039.0
+L0601,8,Subang Jaya,932.0,Full,3,Service Residence,0.7,High,3478.0
+L0602,3,Kepong,920.2,Partial,3,Service Residence,0.9,High,2472.0
+L0603,7,Setapak,1194.3,Partial,3,Apartment,8.4,Low,2353.0
+L0604,19,Setapak,517.4,Partial,2,Condo,1.7,Mid,1277.0
+L0605,5,Subang Jaya,744.5,Full,3,Service Residence,0.5,High,2938.0
+L0606,4,Petaling Jaya,978.3,Partial,3,Service Residence,1.9,High,3387.0
+L0610,6,Setapak,1100.3,Unfurnished,4,Apartment,2.3,Low,2245.0
+L0612,9,Kepong,420.0,Partial,1,Condo,0.5,Mid,1239.0
+L0613,14,Kepong,821.8,Unfurnished,2,Apartment,1.5,Low,1503.0
+L0614,28,Petaling Jaya,1011.3,Partial,2,Apartment,1.3,Mid,2458.0
+L0615,31,Cheras,754.7,Unfurnished,2,Condo,2.7,Mid,1496.0
+L0616,6,Subang Jaya,1028.6,Partial,3,Apartment,3.7,High,3042.0
+L0617,10,Cheras,945.1,Partial,3,Condo,1.6,High,2606.0
+L0618,4,Cheras,703.8,Full,2,Condo,2.4,High,1982.0
+L0619,5,Cheras,739.6,Partial,3,Service Residence,4.9,Mid,2049.0
+L0621,26,Cheras,798.8,Full,3,Condo,2.2,Low,1894.0
+L0623,9,Subang Jaya,667.3,Full,1,Condo,1.4,Mid,2270.0
+L0624,7,Petaling Jaya,991.1,Unfurnished,4,Service Residence,1.6,Mid,3354.0
+L0626,18,Kepong,803.5,Unfurnished,3,Apartment,1.1,Mid,1452.0
+L0628,12,Cheras,944.6,Partial,3,Apartment,1.7,Mid,1939.0
+L0629,11,Cheras,1213.3,Partial,3,Service Residence,0.9,Mid,3532.0
+L0630,7,Cheras,904.7,Full,4,Apartment,5.1,Mid,2171.0
+L0631,12,Kepong,420.0,Full,1,Service Residence,2.6,High,1668.0
+L0632,20,Kepong,934.2,Unfurnished,3,Apartment,7.6,High,1639.0
+L0633,3,Petaling Jaya,1171.4,Unfurnished,4,Service Residence,0.7,Low,3882.0
+L0634,15,Subang Jaya,1274.9,Partial,3,Condo,1.0,High,3780.0
+L0635,4,Petaling Jaya,985.9,Full,4,Condo,3.9,High,3218.0
+L0636,7,Subang Jaya,879.4,Full,3,Service Residence,1.4,High,3279.0
+L0637,5,Petaling Jaya,536.8,Unfurnished,2,Condo,0.9,Mid,1834.0
+L0638,8,Cheras,1593.5,Partial,5,Service Residence,1.6,Mid,4390.0
+L0640,2,Subang Jaya,737.7,Partial,2,Condo,0.9,Mid,2297.0
+L0642,8,Petaling Jaya,1200.4,Partial,4,Apartment,0.7,Mid,3868.0
+L0643,32,Cheras,1285.7,Full,4,Condo,0.4,Low,3399.0
+L0644,1,Petaling Jaya,1514.0,Full,4,Condo,7.6,High,4863.0
+L0645,35,Subang Jaya,807.3,Partial,4,Apartment,1.6,Mid,2285.0
+L0647,11,Kepong,951.7,Full,3,Condo,0.7,Low,2258.0
+L0648,29,Petaling Jaya,717.6,Full,2,Apartment,0.7,Mid,1962.0
+L0650,12,Setapak,744.0,Full,1,Condo,0.7,Mid,2028.0
+L0651,15,Subang Jaya,830.6,Partial,2,Apartment,1.2,Low,2329.0
+L0652,13,Setapak,1169.7,Full,4,Service Residence,1.2,High,3415.0
+L0653,9,Subang Jaya,1291.9,Full,5,Apartment,0.6,High,4291.0
+L0655,17,Subang Jaya,421.9,Partial,2,Condo,2.6,High,1363.0
+L0656,4,Cheras,851.8,Partial,2,Condo,2.5,High,2159.0
+L0657,7,Subang Jaya,873.5,Full,2,Apartment,2.4,High,2856.0
+L0658,8,Subang Jaya,741.3,Partial,2,Condo,0.7,Mid,2297.0
+L0661,35,Cheras,1333.2,Full,4,Service Residence,4.4,Mid,3374.0
+L0662,13,Kepong,699.2,Unfurnished,3,Apartment,3.8,Mid,1369.0
+L0663,10,Cheras,928.1,Partial,3,Condo,1.0,Mid,2181.0
+L0665,18,Cheras,515.4,Unfurnished,3,Apartment,0.4,High,1171.0
+L0666,2,Subang Jaya,1349.2,Partial,4,Service Residence,2.5,High,4468.0
+L0670,7,Cheras,950.7,Partial,3,Apartment,2.3,Mid,2116.0
+L0672,10,Subang Jaya,1127.8,Full,4,Condo,2.5,Low,3761.0
+L0674,3,Cheras,647.0,Full,1,Apartment,1.5,Mid,1531.0
+L0675,13,Subang Jaya,969.3,Unfurnished,2,Condo,0.8,Mid,2811.0
+L0676,13,Subang Jaya,1338.6,Full,4,Condo,1.8,High,4253.0
+L0677,6,Kepong,977.4,Partial,2,Apartment,1.4,High,1938.0
+L0678,5,Petaling Jaya,420.0,Unfurnished,1,Apartment,1.2,Low,1172.0
+L0679,12,Setapak,1015.4,Partial,4,Condo,0.9,Mid,2349.0
+L0680,6,Cheras,420.0,Partial,1,Condo,1.9,Mid,1069.0
+L0682,7,Petaling Jaya,1215.7,Full,4,Condo,1.3,High,4442.0
+L0684,10,Petaling Jaya,835.4,Partial,3,Condo,0.8,Low,2831.0
+L0685,23,Kepong,659.4,Full,1,Condo,0.9,High,1657.0
+L0686,14,Setapak,420.0,Partial,2,Condo,4.9,Low,922.0
+L0687,3,Subang Jaya,880.4,Full,3,Condo,1.8,Low,2985.0
+L0688,5,Kepong,983.1,Partial,3,Condo,1.7,Mid,2187.0
+L0689,0,Petaling Jaya,1204.5,Unfurnished,4,Condo,2.2,Low,3420.0
+L0690,14,Cheras,933.0,Full,3,Apartment,2.0,High,2275.0
+L0691,17,Cheras,1236.4,Full,3,Service Residence,1.4,Low,3526.0
+L0692,5,Subang Jaya,947.6,Unfurnished,2,Service Residence,1.8,Low,2790.0
+L0693,7,Kepong,754.9,Full,2,Condo,2.4,Low,1916.0
+L0694,9,Petaling Jaya,1188.4,Full,3,Service Residence,0.4,Low,4747.0
+L0695,16,Petaling Jaya,480.2,Full,1,Apartment,1.2,High,1528.0
+L0696,10,Kepong,620.8,Partial,3,Condo,1.6,High,1652.0
+L0697,14,Setapak,826.1,Partial,1,Apartment,0.6,High,1926.0
+L0698,2,Kepong,730.1,Partial,1,Service Residence,2.8,Low,1488.0
+L0700,2,Setapak,932.2,Partial,2,Service Residence,1.2,High,2764.0
+L0701,11,Setapak,790.0,Partial,1,Service Residence,9.1,Mid,1932.0
+L0702,4,Subang Jaya,1097.1,Unfurnished,4,Apartment,0.5,Mid,3259.0
+L0703,20,Setapak,1083.5,Partial,3,Apartment,3.5,Mid,2245.0
+L0704,8,Petaling Jaya,490.5,Partial,2,Condo,2.1,Low,1392.0
+L0705,4,Cheras,420.0,Full,1,Apartment,2.2,Mid,1207.0
+L0707,4,Petaling Jaya,761.7,Partial,1,Apartment,7.9,Mid,2133.0
+L0708,25,Petaling Jaya,704.9,Partial,3,Condo,1.9,High,2342.0
+L0709,12,Setapak,831.7,Unfurnished,2,Apartment,0.9,Low,1498.0
+L0710,1,Kepong,1076.2,Unfurnished,3,Condo,3.4,High,2453.0
+L0711,10,Kepong,483.2,Partial,2,Apartment,3.6,High,973.0
+L0712,6,Subang Jaya,1220.6,Full,4,Service Residence,2.3,Mid,4396.0
+L0713,16,Kepong,1120.0,Full,4,Condo,1.0,High,2737.0
+L0715,29,Kepong,811.4,Full,2,Apartment,1.7,Low,1696.0
+L0716,11,Petaling Jaya,1073.1,Unfurnished,2,Service Residence,2.3,Mid,2910.0
+L0717,3,Kepong,695.6,Partial,1,Condo,2.5,Mid,1545.0
+L0718,3,Subang Jaya,838.6,Full,3,Apartment,0.5,High,2773.0
+L0719,5,Cheras,829.8,Partial,3,Condo,1.7,Low,2225.0
+L0720,2,Petaling Jaya,937.1,Full,2,Condo,1.2,Low,3232.0
+L0722,8,Cheras,708.0,Full,2,Condo,1.9,Mid,2087.0
+L0723,4,Subang Jaya,911.9,Full,3,Condo,1.5,Low,3216.0
+L0724,35,Setapak,884.5,Partial,3,Service Residence,5.6,Mid,1966.0
+L0726,14,Subang Jaya,1356.6,Full,4,Condo,5.0,Mid,3819.0
+L0727,6,Petaling Jaya,873.5,Full,3,Service Residence,1.5,Low,3325.0
+L0728,3,Kepong,1431.7,Partial,4,Service Residence,2.3,Mid,3705.0
+L0729,5,Kepong,1228.3,Full,4,Apartment,0.7,Low,3061.0
+L0731,9,Cheras,705.0,Partial,1,Condo,1.9,High,1912.0
+L0732,11,Petaling Jaya,530.0,Partial,1,Apartment,1.8,High,1605.0
+L0734,5,Kepong,1004.8,Full,2,Condo,3.5,Low,2508.0
+L0735,5,Kepong,420.0,Partial,1,Apartment,2.6,High,1167.0
+L0736,8,Setapak,858.3,Partial,2,Condo,2.4,High,2048.0
+L0737,16,Subang Jaya,1056.5,Full,3,Service Residence,3.4,Mid,3364.0
+L0738,13,Petaling Jaya,539.9,Partial,3,Condo,1.7,Low,1655.0
+L0739,12,Cheras,935.8,Partial,3,Service Residence,4.6,Low,2247.0
+L0740,11,Setapak,1155.5,Unfurnished,3,Apartment,0.6,Low,2352.0
+L0741,15,Cheras,652.9,Partial,1,Service Residence,1.4,Mid,1924.0
+L0742,16,Subang Jaya,915.2,Partial,3,Service Residence,0.7,Low,2958.0
+L0743,2,Cheras,803.3,Unfurnished,2,Condo,2.4,Mid,1674.0
+L0744,0,Cheras,873.8,Partial,3,Condo,4.6,Low,2287.0
+L0745,20,Cheras,1057.5,Unfurnished,2,Apartment,2.3,High,2495.0
+L0746,10,Setapak,873.0,Unfurnished,3,Service Residence,2.4,Mid,2466.0
+L0747,35,Setapak,740.7,Unfurnished,2,Condo,2.2,High,1464.0
+L0748,8,Petaling Jaya,653.3,Partial,3,Service Residence,1.0,Mid,2411.0
+L0749,11,Cheras,598.2,Unfurnished,2,Service Residence,0.5,Mid,1489.0
+L0750,4,Petaling Jaya,1165.1,Unfurnished,4,Condo,0.7,Mid,3712.0
+L0751,5,Kepong,742.0,Full,2,Apartment,1.8,Low,1747.0
+L0753,10,Kepong,738.3,Partial,2,Condo,0.6,High,1859.0
+L0754,8,Setapak,837.8,Partial,2,Condo,2.6,Low,1995.0
+L0755,4,Cheras,1165.5,Partial,4,Condo,0.8,High,3083.0
+L0756,6,Subang Jaya,1294.6,Full,5,Condo,3.7,Mid,4056.0
+L0757,1,Kepong,616.6,Partial,3,Service Residence,0.7,Low,1568.0
+L0759,7,Subang Jaya,643.6,Unfurnished,2,Service Residence,9.6,Mid,1703.0
+L0760,6,Subang Jaya,1035.0,Partial,3,Service Residence,2.8,High,3524.0
+L0761,8,Subang Jaya,574.6,Full,1,Service Residence,3.7,Mid,2223.0
+L0762,18,Cheras,1129.5,Unfurnished,3,Apartment,0.3,Low,2789.0
+L0763,8,Setapak,1160.3,Unfurnished,3,Apartment,2.5,Low,1983.0
+L0764,10,Cheras,658.8,Full,2,Apartment,2.3,Mid,1889.0
+L0765,4,Cheras,951.8,Partial,4,Condo,0.8,Mid,2514.0
+L0766,9,Setapak,1030.2,Full,3,Service Residence,3.3,High,3258.0
+L0767,13,Cheras,430.4,Unfurnished,1,Condo,3.9,High,1201.0
+L0768,16,Subang Jaya,864.0,Unfurnished,2,Condo,4.5,Mid,2097.0
+L0769,2,Petaling Jaya,677.0,Unfurnished,2,Service Residence,3.7,Low,1944.0
+L0770,15,Kepong,948.9,Full,2,Service Residence,1.1,High,2567.0
+L0771,24,Kepong,1097.3,Partial,4,Condo,1.4,Mid,1977.0
+L0774,7,Cheras,474.7,Unfurnished,2,Service Residence,2.3,Mid,1446.0
+L0775,5,Petaling Jaya,752.3,Partial,3,Service Residence,1.5,High,2698.0
+L0777,4,Subang Jaya,872.9,Full,4,Apartment,0.3,Mid,3004.0
+L0778,10,Kepong,968.7,Partial,3,Apartment,3.0,Mid,1591.0
+L0779,30,Petaling Jaya,926.1,Full,4,Condo,1.1,Mid,2822.0
+L0780,9,Subang Jaya,1108.2,Unfurnished,3,Condo,3.0,Low,3182.0
+L0781,9,Cheras,1072.8,Partial,3,Apartment,0.4,Low,2654.0
+L0782,10,Kepong,968.8,Partial,3,Apartment,1.9,High,1822.0
+L0783,12,Setapak,987.6,Partial,3,Service Residence,0.9,High,2830.0
+L0784,11,Subang Jaya,1089.1,Partial,3,Service Residence,6.5,High,3370.0
+L0785,4,Cheras,964.6,Full,3,Apartment,0.5,Mid,2639.0
+L0786,22,Cheras,859.0,Partial,3,Service Residence,1.7,Mid,1891.0
+L0788,15,Subang Jaya,975.2,Full,4,Service Residence,2.1,High,3477.0
+L0789,9,Cheras,1241.5,Partial,5,Condo,5.7,Low,3053.0
+L0790,19,Kepong,736.8,Partial,3,Service Residence,0.9,Low,1861.0
+L0791,21,Setapak,784.8,Unfurnished,3,Condo,2.2,Low,1559.0
+L0792,10,Subang Jaya,1030.6,Full,3,Condo,0.5,High,3884.0
+L0793,6,Cheras,899.7,Full,3,Apartment,0.4,Mid,2606.0
+L0794,2,Kepong,903.7,Partial,2,Service Residence,4.3,Low,2034.0
+L0795,9,Setapak,993.7,Partial,3,Condo,1.4,Mid,2255.0
+L0798,12,Kepong,948.5,Partial,3,Apartment,0.4,Mid,1823.0
+L0799,3,Kepong,1311.4,Partial,4,Service Residence,1.4,Mid,3390.0
+L0800,7,Kepong,420.0,Unfurnished,1,Service Residence,1.0,Low,1195.0
+L0801,8,Petaling Jaya,745.4,Full,2,Service Residence,1.1,Mid,3007.0
+L0803,35,Petaling Jaya,1294.7,Partial,4,Apartment,4.4,High,3369.0
+L0804,5,Setapak,1018.4,Full,3,Service Residence,1.6,Mid,2921.0
+L0805,8,Setapak,1107.3,Partial,3,Condo,2.5,Mid,2523.0
+L0806,23,Kepong,1067.7,Partial,3,Condo,1.7,Mid,2142.0
+L0807,24,Petaling Jaya,1456.0,Unfurnished,4,Service Residence,1.6,Mid,4369.0
+L0808,20,Cheras,598.7,Partial,2,Apartment,2.0,Low,1216.0
+L0809,11,Cheras,879.4,Full,2,Apartment,2.1,Mid,2105.0
+L0810,6,Subang Jaya,1365.0,Full,5,Condo,2.6,Mid,4496.0
+L0811,9,Petaling Jaya,554.9,Unfurnished,2,Condo,2.8,High,1692.0
+L0812,1,Petaling Jaya,712.8,Partial,3,Apartment,0.7,High,2370.0
+L0818,1,Petaling Jaya,420.0,Full,2,Condo,1.9,Mid,1799.0
+L0820,4,Petaling Jaya,621.3,Partial,1,Apartment,2.4,Mid,2091.0
+L0821,12,Cheras,1166.5,Partial,4,Service Residence,0.7,Mid,3129.0
+L0822,10,Setapak,1004.3,Partial,2,Condo,1.7,Mid,2529.0
+L0823,2,Petaling Jaya,712.7,Partial,2,Condo,1.2,High,2070.0
+L0825,2,Setapak,1179.1,Full,4,Condo,1.1,High,3195.0
+L0826,18,Setapak,635.3,Unfurnished,1,Apartment,1.3,Low,1314.0
+L0827,7,Cheras,1435.1,Full,5,Condo,2.3,Low,3921.0
+L0828,7,Petaling Jaya,898.5,Unfurnished,2,Condo,2.1,High,2737.0
+L0829,5,Setapak,1111.8,Full,2,Condo,0.2,Low,3371.0
+L0831,11,Kepong,1261.1,Unfurnished,4,Condo,0.9,Mid,2803.0
+L0832,6,Kepong,900.5,Unfurnished,3,Condo,1.9,Mid,1811.0
+L0834,7,Setapak,434.7,Unfurnished,1,Service Residence,2.3,Low,1142.0
+L0835,18,Subang Jaya,1083.6,Full,4,Apartment,2.1,Low,3000.0
+L0840,10,Cheras,1060.8,Unfurnished,4,Condo,1.2,Mid,2594.0
+L0842,10,Cheras,953.1,Full,3,Service Residence,4.1,Low,2815.0
+L0843,4,Cheras,660.1,Unfurnished,2,Condo,6.5,High,1687.0
+L0845,0,Subang Jaya,795.2,Unfurnished,3,Service Residence,1.0,High,2648.0
+L0846,15,Setapak,710.5,Partial,2,Apartment,0.6,Low,1535.0
+L0847,3,Petaling Jaya,961.6,Unfurnished,4,Condo,0.9,High,2871.0
+L0848,7,Kepong,1115.9,Full,3,Condo,1.9,High,2842.0
+L0849,9,Kepong,971.4,Partial,3,Condo,2.9,Low,2061.0
+L0850,7,Petaling Jaya,586.9,Full,1,Apartment,5.2,Mid,2089.0
+L0851,5,Cheras,1003.7,Partial,2,Apartment,1.8,Low,2361.0
+L0852,12,Kepong,689.3,Partial,2,Apartment,0.7,High,1607.0
+L0853,16,Petaling Jaya,1384.5,Partial,4,Condo,2.3,Mid,4068.0
+L0854,8,Kepong,976.8,Partial,2,Condo,0.8,High,2366.0
+L0855,11,Subang Jaya,846.8,Partial,2,Condo,3.2,Mid,2354.0
+L0857,4,Cheras,927.8,Unfurnished,3,Condo,0.8,Low,2106.0
+L0858,2,Setapak,1101.7,Partial,2,Apartment,1.0,Mid,2713.0
+L0859,6,Subang Jaya,656.3,Full,3,Apartment,3.3,Mid,2285.0
+L0860,12,Petaling Jaya,420.0,Unfurnished,1,Service Residence,1.6,High,1372.0
+L0861,1,Cheras,903.8,Full,2,Service Residence,1.1,High,2837.0
+L0862,2,Subang Jaya,703.7,Full,2,Condo,1.3,Mid,2146.0
+L0864,6,Kepong,799.8,Full,4,Condo,4.6,Mid,1893.0
+L0865,14,Subang Jaya,506.9,Full,1,Service Residence,4.3,Low,1571.0
+L0866,3,Cheras,704.9,Partial,2,Service Residence,1.3,Low,2013.0
+L0867,4,Cheras,593.8,Full,2,Service Residence,1.3,Mid,2299.0
+L0868,6,Setapak,870.7,Full,3,Service Residence,1.0,Mid,2486.0
+L0869,5,Setapak,892.5,Unfurnished,3,Condo,1.0,Mid,2002.0
+L0870,14,Cheras,654.5,Unfurnished,2,Apartment,2.6,Mid,1406.0
+L0871,19,Kepong,479.3,Partial,2,Condo,0.5,High,1119.0
+L0874,5,Kepong,796.3,Partial,2,Apartment,8.0,Mid,1488.0
+L0875,18,Subang Jaya,1083.9,Unfurnished,4,Condo,1.6,Mid,2763.0
+L0877,5,Petaling Jaya,1172.1,Full,4,Apartment,0.4,High,4186.0
+L0878,17,Subang Jaya,849.2,Partial,4,Service Residence,0.6,Mid,2999.0
+L0879,9,Subang Jaya,576.1,Unfurnished,1,Condo,1.6,High,1610.0
+L0880,3,Petaling Jaya,892.3,Full,2,Apartment,2.1,Low,2649.0
+L0881,4,Kepong,1036.2,Partial,3,Condo,5.1,High,2402.0
+L0883,8,Petaling Jaya,754.9,Full,3,Condo,1.1,Low,2665.0
+L0884,11,Cheras,467.3,Partial,3,Apartment,0.5,Mid,1210.0
+L0885,18,Subang Jaya,904.5,Partial,3,Apartment,1.4,Low,2501.0
+L0886,4,Cheras,747.9,Unfurnished,3,Condo,4.0,High,1846.0
+L0887,16,Cheras,949.7,Partial,3,Service Residence,1.0,Low,2475.0
+L0888,11,Cheras,420.0,Partial,2,Apartment,3.3,Mid,880.0
+L0889,10,Petaling Jaya,1300.2,Partial,4,Condo,2.4,High,4328.0
+L0890,0,Subang Jaya,754.2,Full,2,Apartment,1.8,Mid,2406.0
+L0892,7,Cheras,1003.1,Full,3,Condo,3.2,Mid,3002.0
+L0893,1,Subang Jaya,605.7,Partial,2,Apartment,4.6,Mid,1667.0
+L0894,7,Petaling Jaya,420.0,Unfurnished,2,Condo,0.4,High,1412.0
+L0895,2,Cheras,1048.9,Partial,3,Service Residence,4.8,Low,2732.0
+L0896,18,Subang Jaya,586.1,Partial,2,Condo,6.5,Mid,1488.0
+L0897,3,Subang Jaya,868.8,Full,3,Service Residence,1.5,Mid,2728.0
+L0899,16,Cheras,1302.9,Full,4,Service Residence,2.7,Low,3632.0
+L0900,3,Kepong,1296.6,Full,3,Service Residence,0.9,Low,3671.0
+L0901,13,Kepong,971.5,Partial,3,Condo,2.6,High,2329.0
+L0902,3,Subang Jaya,495.8,Full,1,Condo,1.8,High,2007.0
+L0903,19,Setapak,862.5,Full,3,Apartment,1.5,High,2182.0
+L0906,9,Setapak,1252.9,Full,4,Service Residence,5.4,Low,3487.0
+L0908,12,Subang Jaya,906.3,Partial,2,Condo,8.2,Mid,2487.0
+L0912,3,Petaling Jaya,508.8,Unfurnished,2,Condo,4.3,High,1677.0
+L0913,5,Petaling Jaya,530.1,Partial,2,Condo,5.0,High,1581.0
+L0914,14,Cheras,708.6,Partial,2,Apartment,1.1,High,1664.0
+L0916,10,Setapak,1081.8,Unfurnished,3,Apartment,0.5,Low,2219.0
+L0917,7,Petaling Jaya,921.7,Unfurnished,2,Apartment,1.5,Low,2635.0
+L0918,14,Setapak,1280.5,Partial,5,Service Residence,2.7,High,3568.0
+L0919,12,Kepong,977.6,Partial,3,Apartment,2.0,Low,1711.0
+L0920,4,Kepong,1037.8,Unfurnished,4,Condo,2.1,High,2366.0
+L0922,2,Setapak,639.2,Full,2,Condo,0.8,High,2252.0
+L0923,7,Kepong,1504.7,Full,5,Service Residence,1.8,High,4379.0
+L0926,9,Setapak,1369.5,Partial,5,Apartment,1.7,Low,2799.0
+L0927,24,Cheras,946.9,Full,3,Condo,2.1,Low,2409.0
+L0928,6,Cheras,1178.1,Full,4,Apartment,2.2,Mid,3428.0
+L0929,8,Setapak,1194.4,Full,3,Apartment,0.4,Mid,3005.0
+L0930,5,Kepong,933.5,Partial,4,Service Residence,2.1,Mid,2428.0
+L0931,4,Petaling Jaya,1155.1,Partial,3,Apartment,0.7,Mid,3649.0
+L0932,17,Subang Jaya,663.3,Full,1,Apartment,4.1,High,2298.0
+L0933,6,Subang Jaya,490.6,Partial,2,Apartment,1.6,Mid,1472.0
+L0934,10,Setapak,1017.8,Partial,1,Service Residence,2.3,Mid,2507.0
+L0935,12,Cheras,1083.3,Partial,4,Condo,7.3,Mid,2484.0
+L0936,8,Petaling Jaya,776.9,Full,3,Condo,1.6,Mid,2837.0
+L0937,2,Petaling Jaya,1016.1,Partial,2,Service Residence,7.3,Mid,3462.0
+L0938,24,Subang Jaya,884.1,Unfurnished,3,Service Residence,2.7,Mid,2253.0
+L0939,10,Subang Jaya,1157.8,Partial,3,Condo,0.8,Low,3950.0
+L0940,12,Kepong,1122.6,Full,2,Apartment,2.6,High,2560.0
+L0942,2,Setapak,1305.7,Unfurnished,4,Condo,3.6,Mid,2716.0
+L0943,4,Cheras,845.3,Full,3,Condo,2.4,Mid,2320.0
+L0948,4,Setapak,688.4,Partial,1,Apartment,3.8,Mid,1561.0
+L0949,27,Setapak,1328.0,Unfurnished,4,Apartment,0.7,Mid,2475.0
+L0950,11,Kepong,1000.7,Full,3,Apartment,0.7,High,2212.0
+L0952,20,Petaling Jaya,490.4,Partial,2,Condo,1.2,Low,1823.0
+L0953,9,Cheras,987.9,Partial,4,Condo,2.3,Mid,2581.0
+L0954,20,Cheras,420.0,Unfurnished,2,Condo,2.9,Mid,1017.0
+L0956,17,Petaling Jaya,420.0,Full,2,Service Residence,1.1,High,1808.0
+L0957,11,Kepong,1016.6,Partial,3,Service Residence,0.9,Low,2520.0
+L0958,15,Subang Jaya,509.3,Partial,2,Apartment,7.4,Mid,1313.0
+L0959,13,Subang Jaya,420.0,Unfurnished,2,Apartment,2.3,High,975.0
+L0960,2,Subang Jaya,1777.6,Full,5,Condo,1.6,Mid,5651.0
+L0961,0,Cheras,1076.9,Partial,3,Condo,2.2,High,2940.0
+L0962,8,Subang Jaya,908.6,Unfurnished,3,Service Residence,5.2,Mid,2759.0
+L0964,8,Setapak,1142.6,Full,3,Condo,1.9,High,3072.0
+L0965,18,Setapak,922.9,Full,4,Service Residence,2.7,Low,2216.0
+L0966,7,Subang Jaya,1226.8,Full,3,Condo,0.5,Low,4149.0
+L0967,2,Setapak,566.5,Partial,2,Condo,4.1,Mid,1271.0
+L0970,12,Kepong,1404.5,Unfurnished,4,Apartment,1.2,High,2685.0
+L0971,10,Cheras,420.0,Full,1,Service Residence,2.7,Low,1544.0
+L0972,19,Kepong,1238.9,Partial,3,Service Residence,12.0,Mid,2890.0
+L0975,11,Cheras,1168.4,Partial,4,Condo,2.1,High,2971.0
+L0978,7,Cheras,1173.9,Partial,3,Service Residence,1.5,Mid,3300.0
+L0979,10,Setapak,1086.8,Unfurnished,3,Condo,4.0,Low,2453.0
+L0980,4,Subang Jaya,724.8,Unfurnished,1,Condo,9.7,Mid,2136.0
+L0982,14,Setapak,707.0,Partial,2,Condo,2.0,Mid,1834.0
+L0983,4,Kepong,1209.1,Partial,4,Condo,0.7,Mid,2912.0
+L0984,4,Cheras,946.0,Partial,2,Apartment,3.5,Mid,2149.0
+L0985,4,Petaling Jaya,830.4,Full,4,Apartment,1.2,High,2840.0
+L0988,1,Cheras,694.9,Unfurnished,3,Apartment,2.3,High,2019.0
+L0990,7,Kepong,1012.2,Full,3,Apartment,1.0,Mid,2692.0
+L0992,3,Petaling Jaya,659.3,Full,2,Service Residence,1.5,Mid,2445.0
+L0994,15,Subang Jaya,1034.1,Unfurnished,3,Apartment,7.2,High,2731.0
+L0995,3,Setapak,420.0,Partial,1,Service Residence,1.5,Low,1109.0
+L0996,0,Subang Jaya,1150.5,Partial,2,Apartment,1.2,High,3395.0
+L0998,4,Kepong,1070.4,Unfurnished,4,Service Residence,0.2,Low,2628.0
+L0999,15,Setapak,421.7,Full,1,Apartment,2.9,Low,1206.0
+L1000,15,Kepong,801.9,Full,2,Service Residence,1.4,Low,2338.0
+L1002,7,Cheras,491.6,Full,1,Service Residence,8.1,High,1812.0
+L1003,29,Subang Jaya,448.4,Partial,1,Service Residence,2.5,High,1485.0
+L1004,9,Setapak,812.3,Full,2,Apartment,0.4,Mid,2166.0
+L1005,13,Kepong,531.6,Partial,2,Condo,2.6,Mid,1088.0
+L1006,3,Setapak,1126.2,Partial,4,Condo,1.2,Mid,2744.0
+L1007,9,Petaling Jaya,987.5,Full,3,Condo,2.6,Mid,3371.0
+L1009,10,Subang Jaya,1096.1,Partial,4,Condo,1.4,High,3518.0
+L1010,5,Petaling Jaya,1129.0,Partial,2,Apartment,1.7,Low,3296.0
+L1011,25,Kepong,863.4,Partial,2,Service Residence,7.4,Mid,2072.0
+L1012,8,Petaling Jaya,766.8,Partial,2,Condo,0.3,Low,2633.0
+L1013,6,Subang Jaya,1531.0,Partial,5,Service Residence,8.3,High,4987.0
+L1014,2,Cheras,991.5,Partial,3,Apartment,9.9,High,2385.0
+L1015,35,Petaling Jaya,1146.5,Partial,3,Service Residence,1.0,High,3339.0
+L1017,6,Cheras,1129.3,Partial,4,Apartment,6.2,Mid,2836.0
+L1018,13,Cheras,980.8,Full,4,Apartment,1.2,Low,2591.0
+L1019,0,Setapak,1203.0,Full,4,Condo,2.8,High,3478.0
+L1021,35,Cheras,613.7,Unfurnished,1,Apartment,0.2,Low,1187.0
+L1022,2,Cheras,1239.3,Partial,5,Service Residence,1.3,Low,3611.0
+L1023,4,Subang Jaya,1187.9,Full,3,Apartment,5.0,High,3710.0
+L1024,5,Petaling Jaya,920.8,Full,3,Apartment,1.6,Low,3037.0
+L1025,5,Cheras,903.1,Partial,2,Apartment,7.6,High,2116.0
+L1026,13,Subang Jaya,847.5,Full,2,Apartment,2.0,Low,2452.0
+L1027,3,Petaling Jaya,1111.0,Full,3,Condo,0.7,Mid,3892.0
+L1028,4,Kepong,444.6,Unfurnished,1,Apartment,1.7,Mid,764.0
+L1029,11,Petaling Jaya,990.6,Unfurnished,3,Condo,3.2,Low,2673.0
+L1030,12,Subang Jaya,1418.1,Full,5,Condo,1.2,High,4660.0
+L1031,4,Setapak,986.0,Full,3,Condo,1.9,Mid,2585.0
+L1032,8,Setapak,581.9,Full,2,Apartment,7.7,High,1520.0
+L1034,11,Cheras,831.9,Full,3,Apartment,1.2,Mid,2066.0
+L1035,17,Petaling Jaya,420.0,Full,2,Condo,5.3,Low,1574.0
+L1036,33,Petaling Jaya,946.3,Partial,3,Apartment,3.2,Low,2387.0
+L1038,10,Setapak,597.2,Full,2,Service Residence,1.0,Mid,2015.0
+L1039,6,Kepong,1076.9,Unfurnished,3,Condo,0.4,Low,2406.0
+L1040,9,Subang Jaya,615.1,Partial,2,Service Residence,8.2,Mid,1979.0
+L1043,13,Cheras,1343.4,Partial,5,Apartment,0.6,Mid,3074.0
+L1044,9,Kepong,420.0,Unfurnished,1,Condo,0.6,Low,945.0
+L1046,11,Subang Jaya,1274.2,Full,3,Apartment,0.6,Low,3980.0
+L1047,7,Petaling Jaya,984.5,Partial,3,Condo,3.6,Low,2942.0
+L1048,2,Setapak,502.9,Full,2,Service Residence,0.5,High,1667.0
+L1049,5,Setapak,1038.2,Full,3,Apartment,1.2,Mid,2608.0
+L1051,4,Cheras,1147.2,Unfurnished,4,Service Residence,1.6,Mid,3140.0
+L1052,5,Petaling Jaya,1144.4,Full,4,Apartment,1.7,Low,3837.0
+L1053,5,Subang Jaya,1429.6,Unfurnished,5,Service Residence,0.7,Mid,4758.0
+L1054,8,Kepong,958.2,Full,2,Apartment,0.5,High,2474.0
+L1055,8,Setapak,796.3,Unfurnished,1,Service Residence,0.5,High,2092.0
+L1056,11,Petaling Jaya,1143.4,Full,3,Apartment,2.0,High,3529.0
+L1058,4,Setapak,927.5,Full,3,Condo,4.3,Low,2178.0
+L1059,9,Subang Jaya,420.0,Full,2,Apartment,1.5,Low,1592.0
+L1060,4,Cheras,425.3,Full,2,Service Residence,2.1,High,1467.0
+L1061,10,Cheras,450.6,Full,2,Condo,3.9,Mid,1675.0
+L1062,3,Kepong,1441.4,Unfurnished,4,Apartment,4.8,Low,2592.0
+L1064,3,Subang Jaya,420.0,Full,1,Service Residence,1.2,Mid,1594.0
+L1065,3,Petaling Jaya,648.8,Unfurnished,2,Condo,3.1,Mid,2159.0
+L1066,4,Cheras,1013.1,Unfurnished,2,Condo,4.3,Mid,2224.0
+L1067,8,Cheras,654.8,Full,3,Apartment,0.9,Low,1776.0
+L1069,3,Subang Jaya,887.9,Full,4,Apartment,4.4,Mid,2958.0
+L1070,6,Petaling Jaya,1261.3,Unfurnished,4,Service Residence,1.3,High,4096.0
+L1071,5,Setapak,420.0,Unfurnished,1,Apartment,1.1,Low,811.0
+L1072,4,Subang Jaya,1302.3,Full,4,Service Residence,2.3,Mid,4335.0
+L1073,15,Setapak,952.6,Partial,2,Condo,2.3,High,2173.0
+L1074,14,Setapak,1069.8,Full,4,Apartment,0.7,Low,2938.0
+L1075,15,Subang Jaya,420.0,Unfurnished,1,Condo,1.2,Low,1194.0
+L1076,16,Kepong,1015.5,Unfurnished,3,Service Residence,8.6,Low,2262.0
+L1077,10,Petaling Jaya,1179.5,Partial,4,Apartment,2.5,Low,3318.0
+L1078,14,Cheras,890.4,Partial,3,Apartment,4.9,Mid,1938.0
+L1079,15,Cheras,1009.5,Full,3,Apartment,3.6,Mid,2622.0
+L1082,13,Cheras,949.7,Partial,4,Condo,1.2,Mid,2318.0
+L1083,9,Cheras,1014.2,Partial,4,Apartment,3.3,Mid,2501.0
+L1084,4,Subang Jaya,819.1,Partial,3,Condo,2.4,High,2614.0
+L1086,10,Subang Jaya,582.4,Partial,1,Apartment,3.2,High,1629.0
+L1088,7,Cheras,1056.9,Partial,3,Apartment,1.0,Mid,2492.0
+L1089,10,Cheras,1185.5,Full,4,Apartment,2.3,High,3354.0
+L1090,3,Petaling Jaya,990.7,Partial,3,Service Residence,2.0,Mid,3211.0
+L1091,10,Setapak,972.0,Unfurnished,3,Condo,8.6,High,2055.0
+L1092,3,Cheras,780.7,Partial,2,Condo,2.8,High,1902.0
+L1093,5,Subang Jaya,1173.4,Unfurnished,3,Condo,0.6,High,3792.0
+L1094,2,Subang Jaya,1027.0,Unfurnished,3,Apartment,0.9,Mid,2982.0
+L1095,7,Petaling Jaya,922.1,Full,3,Apartment,0.7,Mid,3135.0
+L1098,10,Petaling Jaya,484.2,Full,2,Condo,2.4,Mid,1768.0
+L1099,7,Kepong,522.8,Partial,2,Apartment,3.4,Mid,1198.0
+L1100,6,Cheras,1005.5,Partial,2,Apartment,6.1,Mid,2242.0
+L1102,9,Subang Jaya,1051.1,Unfurnished,3,Apartment,4.4,Mid,2640.0
+L1104,16,Cheras,420.0,Full,1,Condo,2.4,Low,1331.0
+L1105,3,Subang Jaya,730.0,Partial,3,Service Residence,1.0,Low,2285.0
+L1107,3,Petaling Jaya,420.0,Full,1,Condo,1.5,Low,1388.0
+L1108,6,Kepong,1131.6,Partial,4,Apartment,2.7,Mid,2472.0
+L1109,13,Kepong,1185.6,Partial,4,Condo,0.5,Low,2732.0
+L1110,21,Cheras,856.1,Unfurnished,2,Condo,3.6,High,1656.0
+L1111,21,Setapak,788.6,Partial,2,Service Residence,2.7,Low,1763.0
+L1112,9,Cheras,681.7,Full,2,Condo,4.1,Mid,1963.0
+L1113,6,Cheras,631.4,Unfurnished,3,Service Residence,3.6,Mid,1616.0
+L1114,17,Kepong,984.8,Unfurnished,4,Condo,0.9,Low,2064.0
+L1115,12,Petaling Jaya,1371.5,Full,4,Condo,1.3,Mid,4601.0
+L1116,15,Petaling Jaya,908.7,Partial,2,Condo,1.6,Low,2527.0
+L1117,3,Setapak,599.3,Unfurnished,2,Apartment,1.3,High,1091.0
+L1119,10,Subang Jaya,641.3,Full,2,Condo,1.7,Mid,2151.0
+L1120,9,Cheras,787.1,Unfurnished,3,Condo,1.5,High,1774.0
+L1122,8,Kepong,1061.0,Unfurnished,3,Condo,1.0,Low,2278.0
+L1124,14,Subang Jaya,1154.5,Unfurnished,4,Apartment,1.0,High,2891.0
+L1125,3,Petaling Jaya,794.1,Partial,1,Service Residence,1.2,Mid,2703.0
+L1126,6,Subang Jaya,908.8,Full,3,Service Residence,0.8,Low,3416.0
+L1127,9,Kepong,1412.3,Unfurnished,4,Apartment,1.0,High,2967.0
+L1128,10,Setapak,1251.5,Full,5,Condo,0.8,High,3635.0
+L1129,3,Petaling Jaya,976.7,Full,3,Condo,3.5,High,3272.0
+L1130,22,Petaling Jaya,1227.9,Partial,4,Condo,0.5,High,3692.0
+L1131,11,Setapak,1067.4,Full,2,Condo,1.0,High,2783.0
+L1132,18,Petaling Jaya,916.6,Full,4,Condo,2.1,Mid,2890.0
+L1133,15,Cheras,1063.9,Full,4,Service Residence,2.1,Mid,3014.0
+L1134,4,Subang Jaya,710.5,Partial,2,Condo,1.1,Low,2150.0
+L1135,23,Cheras,939.0,Partial,2,Apartment,0.4,Low,2325.0
+L1136,20,Setapak,1018.7,Full,2,Service Residence,11.4,Mid,2729.0
+L1137,9,Setapak,606.4,Partial,2,Apartment,1.1,Low,1385.0
+L1138,5,Subang Jaya,1090.6,Partial,3,Apartment,3.0,Mid,3345.0
+L1139,28,Kepong,864.5,Partial,4,Apartment,6.2,Mid,1717.0
+L1140,5,Cheras,1376.6,Full,5,Apartment,1.4,High,4027.0
+L1141,2,Subang Jaya,1110.3,Full,3,Condo,4.5,Mid,3694.0
+L1142,0,Kepong,835.6,Unfurnished,3,Service Residence,8.7,Mid,1923.0
+L1145,6,Kepong,783.9,Partial,3,Condo,0.9,Mid,1954.0
+L1146,8,Setapak,924.4,Partial,2,Service Residence,1.0,Mid,2511.0
+L1147,18,Kepong,1186.9,Unfurnished,4,Condo,2.6,Mid,2310.0
+L1148,8,Petaling Jaya,1057.7,Full,4,Condo,2.7,Mid,3812.0
+L1150,6,Subang Jaya,818.7,Partial,2,Condo,0.7,Low,2603.0
+L1151,9,Cheras,1379.0,Unfurnished,4,Condo,3.5,Mid,3493.0
+L1152,19,Subang Jaya,1099.2,Partial,3,Condo,2.1,Low,3307.0
+L1153,19,Petaling Jaya,608.2,Full,2,Apartment,2.8,High,2146.0
+L1157,7,Subang Jaya,860.5,Partial,2,Service Residence,3.6,Low,2596.0
+L1158,5,Cheras,1007.1,Partial,3,Apartment,3.2,Mid,2580.0
+L1159,6,Setapak,797.9,Unfurnished,3,Apartment,4.1,Low,1341.0
+L1160,14,Kepong,1223.5,Full,3,Apartment,1.9,Mid,2565.0
+L1161,22,Petaling Jaya,1308.3,Unfurnished,4,Service Residence,1.5,High,3812.0
+L1162,10,Petaling Jaya,558.0,Full,1,Apartment,2.6,Mid,2109.0
+L1163,7,Cheras,429.6,Full,1,Service Residence,1.3,High,1855.0
+L1164,18,Subang Jaya,599.8,Partial,2,Condo,1.6,Low,1749.0
+L1165,18,Subang Jaya,909.4,Unfurnished,3,Condo,0.4,Mid,2601.0
+L1166,1,Subang Jaya,420.0,Full,2,Condo,0.9,High,1701.0
+L1167,6,Petaling Jaya,624.9,Unfurnished,1,Service Residence,1.4,Mid,2179.0
+L1168,2,Petaling Jaya,1063.6,Unfurnished,3,Condo,3.9,Mid,3170.0
+L1169,16,Petaling Jaya,946.1,Partial,4,Apartment,2.4,Low,2692.0
+L1171,5,Petaling Jaya,763.2,Partial,3,Condo,1.0,Mid,2311.0
+L1172,13,Petaling Jaya,902.8,Full,3,Service Residence,6.1,Low,2937.0
+L1174,8,Kepong,917.8,Unfurnished,3,Condo,2.8,Mid,1674.0
+L1175,24,Kepong,666.6,Full,3,Apartment,2.3,High,1512.0
+L1176,3,Kepong,906.7,Full,2,Apartment,1.2,High,2199.0
+L1177,24,Setapak,876.7,Full,3,Condo,0.9,High,2091.0
+L1178,1,Cheras,1108.5,Unfurnished,4,Condo,1.7,Mid,2833.0
+L1179,31,Cheras,1118.9,Full,4,Apartment,1.6,Mid,2530.0
+L1180,7,Setapak,559.8,Partial,2,Condo,0.4,Mid,1482.0
+L1181,4,Petaling Jaya,1260.9,Partial,5,Service Residence,1.3,Low,4391.0
+L1182,12,Kepong,811.2,Unfurnished,2,Service Residence,2.9,High,1921.0
+L1183,32,Cheras,487.3,Partial,2,Apartment,3.2,Mid,948.0
+L1184,17,Cheras,431.3,Full,1,Apartment,4.8,Low,1053.0
+L1185,12,Petaling Jaya,1082.4,Partial,3,Service Residence,1.5,High,3597.0
+L1187,15,Petaling Jaya,516.0,Unfurnished,2,Service Residence,0.8,Mid,1511.0
+L1188,2,Petaling Jaya,466.4,Full,2,Apartment,2.2,High,1764.0
+L1189,13,Subang Jaya,770.5,Partial,3,Condo,2.9,High,2573.0
+L1190,5,Subang Jaya,420.0,Partial,1,Condo,2.0,Mid,1631.0
+L1193,13,Petaling Jaya,1120.1,Full,4,Apartment,2.3,Mid,3524.0
+L1194,9,Petaling Jaya,511.2,Full,1,Condo,2.9,Low,1818.0
+L1195,21,Petaling Jaya,869.7,Unfurnished,2,Condo,1.7,High,2109.0
+L1197,14,Petaling Jaya,1136.1,Partial,2,Apartment,0.2,Mid,3165.0
+L1198,9,Setapak,1070.3,Partial,4,Condo,1.7,Mid,2512.0
+L1199,27,Petaling Jaya,1462.6,Full,4,Service Residence,1.0,High,4755.0
+L1201,21,Petaling Jaya,658.7,Full,1,Condo,1.5,High,2209.0
+L1202,6,Petaling Jaya,1227.7,Full,4,Apartment,0.9,Mid,4269.0
+L1204,20,Subang Jaya,1512.2,Partial,5,Condo,1.6,Low,4330.0
+L1205,12,Setapak,730.4,Partial,2,Apartment,6.4,Low,1332.0
+L1206,6,Petaling Jaya,644.0,Partial,2,Apartment,1.0,Low,2008.0
+L1207,26,Subang Jaya,891.7,Full,3,Service Residence,2.7,Low,2765.0
+L1209,9,Cheras,1088.7,Partial,3,Service Residence,0.8,High,3256.0
+L1210,13,Petaling Jaya,809.1,Partial,3,Condo,3.1,Mid,2334.0
+L1211,20,Petaling Jaya,1697.6,Partial,5,Condo,1.6,High,5050.0
+L1212,2,Cheras,873.8,Full,3,Service Residence,1.1,Mid,2841.0
+L1213,29,Kepong,694.3,Full,3,Service Residence,3.0,High,1928.0
+L1215,6,Petaling Jaya,743.2,Partial,2,Condo,1.8,Mid,2278.0
+L1216,19,Subang Jaya,1084.7,Full,3,Apartment,1.5,High,3472.0
+L1217,0,Setapak,1059.3,Unfurnished,3,Condo,1.2,Mid,2332.0
+L1218,8,Petaling Jaya,1522.9,Full,5,Condo,1.2,High,5190.0
+L1219,21,Petaling Jaya,1235.6,Partial,4,Condo,2.5,Mid,3360.0
+L1220,15,Setapak,654.5,Unfurnished,2,Service Residence,3.1,Mid,1590.0
+L1221,3,Subang Jaya,1042.4,Unfurnished,3,Apartment,0.7,Mid,2727.0
+L1222,13,Subang Jaya,797.2,Unfurnished,2,Service Residence,8.8,Mid,2173.0
+L1223,9,Setapak,457.0,Partial,2,Condo,1.6,Mid,1383.0
+L1225,3,Cheras,704.7,Unfurnished,3,Condo,0.8,Mid,1626.0
+L1226,1,Cheras,630.7,Full,1,Service Residence,0.7,High,2251.0
+L1227,10,Subang Jaya,651.4,Full,2,Apartment,2.4,Mid,1887.0
+L1228,4,Petaling Jaya,1048.4,Partial,3,Condo,6.8,High,3308.0
+L1229,26,Cheras,918.5,Partial,3,Apartment,0.7,Low,1989.0
+L1230,6,Kepong,1318.5,Partial,3,Apartment,3.3,Mid,2404.0
+L1231,28,Cheras,1182.6,Partial,4,Apartment,6.3,Mid,2397.0
+L1232,13,Setapak,704.2,Partial,3,Apartment,1.1,Low,1828.0
+L1234,7,Subang Jaya,629.8,Unfurnished,2,Condo,0.9,Mid,1631.0
+L1236,12,Setapak,833.6,Unfurnished,3,Service Residence,0.8,Mid,2069.0
+L1237,8,Subang Jaya,685.4,Full,1,Apartment,3.3,Mid,2303.0
+L1238,6,Setapak,909.8,Full,3,Condo,5.3,Mid,2248.0
+L1239,3,Cheras,904.2,Partial,3,Apartment,1.0,High,2365.0
+L1240,3,Kepong,983.9,Full,3,Service Residence,2.8,Low,2662.0
+L1242,3,Setapak,1122.2,Partial,3,Apartment,0.3,Mid,2844.0
+L1243,0,Cheras,1085.9,Partial,3,Apartment,3.7,High,2732.0
+L1245,6,Cheras,517.8,Full,1,Service Residence,1.1,Mid,1726.0
+L1247,3,Subang Jaya,596.5,Unfurnished,1,Apartment,0.9,Low,1449.0
+L1248,11,Petaling Jaya,1190.4,Partial,3,Condo,1.5,Low,3606.0
+L1250,29,Petaling Jaya,593.6,Full,1,Apartment,8.5,High,1884.0
+L1251,14,Cheras,1060.6,Partial,2,Apartment,4.4,Mid,2369.0
+L1252,14,Cheras,703.1,Full,2,Apartment,2.0,Mid,1861.0
+L1253,4,Cheras,824.5,Full,2,Condo,1.7,Mid,2359.0
+L1254,3,Petaling Jaya,734.9,Unfurnished,2,Service Residence,3.1,High,2423.0
+L1255,5,Petaling Jaya,728.6,Partial,2,Service Residence,2.3,Mid,2540.0
+L1256,7,Petaling Jaya,944.4,Unfurnished,2,Condo,3.6,High,2553.0
+L1257,6,Cheras,1151.3,Partial,4,Condo,0.8,Mid,3158.0
+L1258,25,Petaling Jaya,978.1,Unfurnished,4,Condo,4.5,Mid,2753.0
+L1259,12,Petaling Jaya,900.8,Full,4,Service Residence,2.2,Mid,3127.0
+L1260,12,Setapak,1074.4,Unfurnished,5,Condo,1.2,Low,2619.0
+L1262,12,Petaling Jaya,1035.7,Unfurnished,4,Service Residence,1.8,High,3163.0
+L1263,1,Kepong,569.5,Unfurnished,2,Apartment,4.4,High,1123.0
+L1264,11,Petaling Jaya,1176.4,Unfurnished,5,Service Residence,1.0,Low,3757.0
+L1265,22,Cheras,915.2,Full,2,Service Residence,1.3,Low,2604.0
+L1266,16,Subang Jaya,1129.3,Partial,4,Condo,3.5,Mid,3201.0
+L1268,1,Cheras,1357.6,Unfurnished,4,Apartment,1.7,Low,3062.0
+L1269,6,Petaling Jaya,1130.9,Unfurnished,2,Service Residence,3.3,Mid,3486.0
+L1270,2,Kepong,650.6,Full,2,Service Residence,1.1,Mid,1822.0
+L1271,6,Kepong,919.0,Full,4,Service Residence,1.1,High,2740.0
+L1275,12,Petaling Jaya,816.0,Partial,3,Apartment,0.6,Mid,2265.0
+L1278,16,Subang Jaya,420.0,Full,2,Apartment,2.0,High,1555.0
+L1279,7,Cheras,543.8,Partial,2,Service Residence,0.6,Low,1744.0
+L1280,3,Subang Jaya,922.7,Partial,4,Service Residence,0.8,High,3181.0
+L1281,10,Setapak,1052.6,Unfurnished,3,Apartment,4.2,Low,1941.0
+L1282,10,Cheras,578.0,Partial,2,Service Residence,0.4,Low,2068.0
+L1283,11,Kepong,1668.1,Partial,4,Service Residence,0.7,High,4080.0
+L1284,13,Cheras,420.0,Unfurnished,1,Condo,3.3,Low,700.0
+L1285,4,Subang Jaya,1585.2,Unfurnished,5,Apartment,4.2,High,4152.0
+L1286,5,Subang Jaya,1144.7,Unfurnished,3,Condo,3.1,Low,3204.0
+L1288,9,Kepong,536.8,Full,2,Apartment,1.7,Low,1290.0
+L1289,5,Petaling Jaya,1137.6,Partial,3,Condo,0.8,Low,3815.0
+L1290,3,Petaling Jaya,656.4,Unfurnished,3,Apartment,2.1,Mid,1969.0
+L1291,4,Cheras,1203.8,Partial,3,Condo,3.3,Low,2869.0
+L1295,2,Cheras,736.0,Full,4,Service Residence,3.8,Mid,2253.0
+L1296,25,Kepong,914.1,Full,3,Condo,1.6,High,2285.0
+L1297,11,Petaling Jaya,665.3,Full,2,Apartment,1.4,Low,1974.0
+L1298,3,Kepong,1482.9,Full,4,Condo,0.5,Low,3613.0
+L1299,8,Petaling Jaya,1319.4,Full,4,Condo,1.0,Low,4637.0
+L1300,4,Petaling Jaya,674.5,Full,1,Service Residence,2.4,Low,2640.0
+L1301,3,Kepong,861.1,Unfurnished,1,Condo,0.8,Low,1857.0
+L1302,4,Cheras,786.5,Full,2,Condo,7.7,High,2300.0
+L1304,8,Subang Jaya,753.6,Unfurnished,2,Service Residence,1.7,Mid,2276.0
+L1305,4,Setapak,672.5,Unfurnished,3,Apartment,5.2,High,1469.0
+L1306,1,Kepong,1004.5,Unfurnished,3,Apartment,0.6,Low,2086.0
+L1308,12,Subang Jaya,579.9,Unfurnished,2,Service Residence,1.8,Mid,1683.0
+L1310,9,Petaling Jaya,1050.5,Full,3,Service Residence,4.0,Mid,3962.0
+L1311,16,Kepong,1003.9,Partial,3,Apartment,7.5,Low,2079.0
+L1312,17,Subang Jaya,873.5,Partial,2,Service Residence,1.4,Low,2831.0
+L1313,4,Petaling Jaya,645.2,Partial,2,Apartment,8.0,Low,1869.0
+L1315,12,Petaling Jaya,521.1,Partial,1,Service Residence,4.9,Low,1657.0
+L1316,5,Petaling Jaya,1285.9,Unfurnished,5,Apartment,0.6,Low,3926.0
+L1318,4,Kepong,883.6,Full,2,Service Residence,1.4,Mid,2181.0
+L1319,27,Subang Jaya,1230.5,Unfurnished,3,Service Residence,1.1,Mid,3300.0
+L1320,10,Kepong,993.4,Partial,3,Condo,1.6,Low,2257.0
+L1321,14,Subang Jaya,974.1,Full,3,Condo,0.5,Low,3060.0
+L1322,7,Subang Jaya,898.0,Partial,3,Apartment,1.2,High,2797.0
+L1323,22,Subang Jaya,1064.9,Full,4,Apartment,2.0,Mid,2981.0
+L1324,19,Petaling Jaya,713.0,Full,3,Condo,7.5,Low,2350.0
+L1325,14,Kepong,734.5,Partial,3,Condo,1.5,Mid,1863.0
+L1326,34,Subang Jaya,1037.2,Unfurnished,3,Service Residence,2.4,Mid,2672.0
+L1327,6,Petaling Jaya,798.9,Partial,2,Apartment,0.5,Mid,2535.0
+L1328,8,Kepong,1153.0,Full,3,Condo,3.0,Low,3067.0
+L1329,1,Subang Jaya,1112.4,Unfurnished,4,Condo,1.3,High,3302.0
+L1330,13,Subang Jaya,1076.6,Partial,2,Condo,1.1,Low,3014.0
+L1331,10,Setapak,986.9,Full,4,Apartment,1.8,Low,2481.0
+L1333,22,Kepong,660.4,Unfurnished,2,Service Residence,0.8,Low,1224.0
+L1334,3,Subang Jaya,995.2,Unfurnished,3,Condo,1.8,Mid,3062.0
+L1335,2,Kepong,1085.5,Partial,3,Condo,2.1,Low,2486.0
+L1336,2,Petaling Jaya,678.0,Full,1,Apartment,1.3,Mid,2448.0
+L1337,27,Subang Jaya,1207.5,Full,4,Condo,0.9,High,3642.0
+L1338,11,Cheras,918.6,Partial,3,Service Residence,0.6,Mid,2671.0
+L1339,6,Setapak,1145.2,Unfurnished,3,Service Residence,1.4,High,2988.0
+L1340,7,Cheras,759.2,Full,3,Condo,6.3,High,2195.0
+L1341,11,Subang Jaya,422.2,Unfurnished,2,Condo,1.4,Mid,915.0
+L1343,10,Kepong,799.6,Full,3,Condo,0.5,Mid,2244.0
+L1345,9,Kepong,1102.4,Full,3,Condo,1.2,Mid,2837.0
+L1346,10,Kepong,796.9,Full,3,Condo,0.4,High,2314.0
+L1347,3,Kepong,614.5,Full,2,Condo,1.9,Mid,1861.0
+L1348,2,Cheras,672.7,Full,2,Condo,2.2,Low,1775.0
+L1349,4,Cheras,920.0,Partial,3,Service Residence,1.7,Low,2670.0
+L1350,10,Setapak,1110.2,Full,4,Condo,1.8,Mid,3112.0
+L1351,11,Setapak,1245.5,Unfurnished,4,Service Residence,1.7,Low,2906.0
+L1352,7,Petaling Jaya,1004.2,Unfurnished,3,Condo,0.7,Mid,3072.0
+L1353,3,Petaling Jaya,918.4,Partial,2,Condo,4.1,High,2930.0
+L1354,14,Petaling Jaya,1405.3,Unfurnished,5,Condo,1.4,Low,3885.0
+L1355,3,Setapak,1323.2,Partial,4,Apartment,4.2,High,2924.0
+L1356,5,Setapak,859.0,Partial,3,Apartment,1.0,Mid,1879.0
+L1357,13,Subang Jaya,1086.4,Full,3,Condo,12.0,Mid,3516.0
+L1358,4,Kepong,646.6,Unfurnished,2,Apartment,4.0,Mid,847.0
+L1359,5,Cheras,790.3,Full,2,Service Residence,2.3,High,2526.0
+L1360,2,Petaling Jaya,994.1,Full,2,Apartment,3.5,Mid,3034.0
+L1362,0,Cheras,795.0,Partial,1,Service Residence,2.6,Mid,2124.0
+L1363,6,Kepong,1217.6,Full,3,Condo,1.7,Mid,2648.0
+L1364,3,Petaling Jaya,773.6,Unfurnished,2,Condo,3.8,Mid,2302.0
+L1365,2,Subang Jaya,1443.3,Partial,5,Condo,3.5,Low,4280.0
+L1367,10,Kepong,1166.9,Full,5,Condo,2.1,High,3122.0
+L1369,9,Subang Jaya,957.4,Unfurnished,2,Service Residence,1.5,Low,2902.0
+L1370,6,Petaling Jaya,1067.6,Unfurnished,4,Condo,2.3,Mid,3332.0
+L1372,35,Kepong,1154.6,Full,4,Condo,2.0,Low,2780.0
+L1373,18,Setapak,1363.3,Partial,4,Apartment,2.4,Mid,2993.0
+L1374,3,Setapak,1087.8,Partial,3,Service Residence,1.6,High,3183.0
+L1375,11,Cheras,972.5,Full,2,Apartment,1.0,Mid,2285.0
+L1377,8,Cheras,1013.5,Full,3,Condo,2.5,Mid,3003.0
+L1378,2,Setapak,715.3,Partial,1,Condo,3.1,Mid,1685.0
+L1379,13,Cheras,1052.2,Full,3,Apartment,1.0,Mid,2837.0
+L1380,11,Subang Jaya,480.1,Partial,1,Condo,3.3,Mid,1549.0
+L1382,7,Petaling Jaya,1133.3,Unfurnished,4,Condo,1.2,High,3408.0
+L1383,7,Setapak,1038.0,Partial,4,Service Residence,0.8,Low,3067.0
+L1384,10,Petaling Jaya,643.3,Full,2,Apartment,3.6,Mid,1996.0
+L1385,11,Cheras,1038.1,Full,4,Apartment,1.6,Mid,2806.0
+L1386,12,Subang Jaya,750.6,Partial,3,Condo,0.9,Low,2215.0
+L1387,8,Kepong,981.5,Full,3,Service Residence,1.5,Mid,2872.0
+L1388,19,Cheras,1151.6,Full,4,Apartment,1.4,Mid,3071.0
+L1389,15,Petaling Jaya,1100.4,Full,3,Condo,0.5,High,3802.0
+L1390,21,Cheras,1396.5,Full,5,Service Residence,1.3,Mid,3707.0
+L1391,8,Setapak,849.9,Unfurnished,2,Service Residence,3.0,Mid,2196.0
+L1392,4,Petaling Jaya,934.8,Unfurnished,4,Condo,1.6,Low,2781.0
+L1393,3,Kepong,1229.3,Unfurnished,3,Service Residence,1.5,High,2764.0
+L1394,12,Subang Jaya,895.3,Partial,2,Service Residence,1.4,High,2933.0
+L1395,11,Petaling Jaya,672.5,Partial,3,Apartment,0.7,High,2266.0
+L1397,11,Subang Jaya,565.6,Unfurnished,2,Service Residence,1.5,Mid,1429.0
+L1398,9,Subang Jaya,567.1,Full,3,Apartment,1.9,Mid,2079.0
+L1399,10,Subang Jaya,1172.8,Full,3,Condo,4.0,Low,3885.0
+L1400,6,Subang Jaya,778.6,Partial,2,Service Residence,1.1,High,2779.0
+L1401,9,Petaling Jaya,1155.1,Unfurnished,3,Condo,2.8,Mid,3440.0
+L1404,4,Setapak,643.2,Unfurnished,2,Condo,0.5,High,1575.0
+L1405,11,Cheras,1294.0,Unfurnished,4,Condo,0.3,Low,3336.0
+L1407,5,Subang Jaya,839.7,Full,4,Service Residence,1.0,High,3395.0
+L1408,6,Subang Jaya,727.8,Full,3,Condo,2.1,Mid,2332.0
+L1411,7,Cheras,1402.3,Unfurnished,4,Service Residence,6.5,High,3652.0
+L1412,6,Cheras,886.5,Unfurnished,2,Condo,7.5,High,2100.0
+L1414,12,Setapak,1041.6,Partial,3,Service Residence,1.8,High,2691.0
+L1415,25,Subang Jaya,891.9,Unfurnished,2,Condo,4.6,Mid,2104.0
+L1416,12,Petaling Jaya,824.3,Partial,2,Apartment,1.5,High,2618.0
+L1418,8,Subang Jaya,659.5,Partial,2,Apartment,1.2,Mid,1925.0
+L1419,8,Cheras,814.2,Full,2,Condo,2.3,High,2310.0
+L1420,19,Kepong,852.0,Partial,3,Service Residence,2.2,Low,2146.0
+L1421,1,Petaling Jaya,1320.5,Full,3,Service Residence,1.9,Low,4676.0
+L1422,7,Subang Jaya,819.0,Full,3,Apartment,1.1,Low,2817.0
+L1423,16,Petaling Jaya,624.0,Partial,1,Service Residence,4.0,Mid,1764.0
+L1424,19,Setapak,871.2,Partial,2,Condo,1.0,Mid,2029.0
+L1425,12,Subang Jaya,710.1,Full,2,Condo,1.6,High,2318.0
+L1426,25,Cheras,717.2,Full,3,Service Residence,2.9,High,2288.0
+L1427,6,Petaling Jaya,1133.4,Partial,3,Condo,2.6,Mid,3447.0
+L1428,14,Setapak,848.6,Partial,3,Condo,4.4,Mid,2026.0
+L1430,13,Cheras,1195.0,Partial,4,Condo,5.6,Low,3119.0
+L1432,21,Kepong,577.2,Partial,1,Condo,2.1,Mid,1304.0
+L1433,9,Setapak,890.7,Partial,3,Apartment,7.4,High,1920.0
+L1436,5,Cheras,935.8,Full,3,Apartment,5.2,Low,2368.0
+L1437,4,Kepong,420.0,Full,2,Condo,1.7,Mid,1150.0
+L1438,7,Cheras,776.4,Full,2,Service Residence,2.3,Mid,2525.0
+L1440,15,Cheras,1275.9,Unfurnished,3,Service Residence,2.1,High,3490.0
+L1441,3,Petaling Jaya,1148.9,Partial,3,Service Residence,0.5,Low,4010.0
+L1443,19,Petaling Jaya,883.4,Unfurnished,2,Service Residence,3.3,Mid,2539.0
+L1444,5,Petaling Jaya,639.0,Partial,1,Condo,0.4,High,2199.0
+L1447,3,Subang Jaya,562.6,Partial,2,Service Residence,7.8,Mid,1828.0
+L1450,32,Setapak,1090.4,Unfurnished,4,Service Residence,10.2,High,2320.0
+L1451,12,Subang Jaya,933.4,Full,2,Apartment,1.1,High,2829.0
+L1452,8,Subang Jaya,635.6,Full,3,Condo,0.7,Mid,2301.0
+L1454,13,Cheras,991.4,Partial,3,Condo,2.6,Low,2481.0
+L1456,27,Setapak,840.0,Partial,3,Condo,1.0,Low,1843.0
+L1457,8,Setapak,1244.0,Partial,4,Condo,5.3,High,3099.0
+L1458,15,Petaling Jaya,660.8,Partial,2,Condo,1.7,High,2427.0
+L1459,16,Cheras,1315.1,Partial,3,Condo,4.1,Low,3011.0
+L1460,10,Kepong,1039.2,Unfurnished,4,Apartment,4.8,Low,1777.0
+L1461,18,Kepong,1378.2,Full,4,Condo,1.3,High,3476.0
+L1462,18,Kepong,983.0,Unfurnished,3,Condo,1.1,Mid,2070.0
+L1463,5,Cheras,981.9,Full,3,Condo,0.6,Mid,3261.0
+L1464,14,Subang Jaya,1074.1,Partial,4,Apartment,0.7,Low,3006.0
+L1466,19,Petaling Jaya,827.2,Full,2,Condo,2.6,Mid,2690.0
+L1467,4,Kepong,420.0,Full,2,Condo,1.1,Mid,1274.0
+L1468,8,Kepong,907.5,Unfurnished,3,Condo,0.9,Low,1996.0
+L1469,4,Petaling Jaya,869.1,Partial,4,Service Residence,12.0,Mid,3040.0
+L1470,12,Petaling Jaya,1080.6,Partial,2,Condo,5.2,Mid,2989.0
+L1471,3,Kepong,1057.7,Partial,5,Service Residence,1.0,Low,2982.0
+L1472,3,Setapak,829.5,Full,4,Condo,0.4,High,2510.0
+L1473,5,Petaling Jaya,830.1,Unfurnished,2,Service Residence,3.8,Low,2594.0
+L1474,1,Cheras,909.7,Unfurnished,3,Condo,1.3,High,2439.0
+L1475,17,Cheras,1121.3,Unfurnished,4,Apartment,2.1,Mid,2306.0
+L1476,19,Subang Jaya,749.0,Full,3,Service Residence,4.5,Low,2419.0
+L1477,20,Cheras,966.9,Partial,4,Apartment,2.1,Mid,2131.0
+L1478,7,Kepong,1155.4,Full,4,Service Residence,6.4,Mid,3085.0
+L1479,8,Cheras,1127.5,Partial,3,Condo,3.3,Mid,2861.0
+L1480,9,Cheras,1254.4,Full,3,Condo,1.5,High,3675.0
+L1481,8,Cheras,990.8,Partial,3,Condo,4.9,High,2418.0
+L1482,23,Subang Jaya,965.7,Unfurnished,2,Service Residence,2.2,Low,2379.0
+L1484,22,Kepong,989.2,Full,3,Condo,1.0,Mid,2038.0
+L1485,6,Setapak,824.1,Unfurnished,3,Service Residence,6.2,Low,1739.0
+L1486,6,Subang Jaya,1020.7,Full,3,Service Residence,2.7,Mid,3448.0
+L1487,33,Cheras,1028.9,Full,4,Apartment,0.7,High,2567.0
+L1488,8,Petaling Jaya,959.7,Full,3,Apartment,0.7,Low,3069.0
+L1489,17,Petaling Jaya,1028.0,Partial,3,Apartment,3.5,High,2787.0
+L1490,9,Petaling Jaya,1038.9,Full,4,Apartment,1.3,Low,3413.0
+L1491,14,Cheras,704.3,Unfurnished,2,Apartment,8.5,Low,1075.0
+L1495,7,Kepong,1483.1,Full,5,Condo,3.1,High,3636.0
+L1498,11,Petaling Jaya,1123.9,Partial,3,Apartment,0.7,Mid,3137.0
+L1499,4,Cheras,1072.6,Partial,3,Apartment,4.6,Mid,2399.0
+L1500,27,Subang Jaya,1216.7,Unfurnished,4,Service Residence,3.5,Mid,3185.0
